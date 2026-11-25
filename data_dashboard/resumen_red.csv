@@ -1,0 +1,2 @@
+Nodos,Aristas,Densidad,Componentes,Pymes en la gigante (%),Diámetro (gigante),Distancia media (gigante),Grado medio,Grado máximo,Grado mínimo,Clustering medio,Transitividad,Asortatividad por grado,Reciprocidad (red dirigida),Modularidad (Louvain),Clustering ER,Componentes ER,Pymes con ubicación,Aristas misma región (%)
+184.0,514.0,0.030529817058683774,19.0,54.34782608695652,10.0,3.707272727272727,5.586956521739131,31.0,0.0,0.3783056012678699,0.4997176736307171,0.4405682422703473,0.3525641025641026,0.6655507786817882,0.032549253282948935,1.55,140,76.07142857142857
