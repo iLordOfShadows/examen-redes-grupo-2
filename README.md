@@ -40,6 +40,7 @@ de cuentas similares, solo las cuentas que también son pymes de la muestra.
 | `app.py` | Dashboard en Streamlit con 6 módulos |
 | `data/` | Datos de entrada: `nodos.csv`, `aristas.csv`, `sugerencias.csv`, `chile_regiones.geojson` y `ubicaciones_log.tsv` (evidencia de la ciudad de cada pyme) |
 | `data_dashboard/` | Salidas del notebook (sección 10) que lee el dashboard |
+| `figuras/` | Gráficos usados en la presentación |
 | `requirements.txt` | Dependencias del dashboard |
 
 ## Cómo correrlo
