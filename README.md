@@ -3,6 +3,8 @@
 Examen final de **Aprendizaje no supervisado** (Universidad del Desarrollo, 2026) · Grupo 2: Lucas Torres Baeza y
 María Jesús Salinas · Docente: Danilo Gómez Correa.
 
+**Dashboard en línea:** https://redes-pymes-grupo-2.streamlit.app
+
 ## Pregunta
 
 ¿Qué une a las pymes chilenas en Instagram: el rubro, la ciudad o el tamaño? ¿Con qué pymes le conviene colaborar a una
@@ -50,7 +52,8 @@ de cuentas similares, solo las cuentas que también son pymes de la muestra.
 **Notebook.** Abrirlo en Google Colab y ejecutar todo. Si los datos no están en la sesión, la celda de carga los
 descarga de este repositorio.
 
-**Dashboard.**
+**Dashboard.** Está publicado en Streamlit Community Cloud (https://redes-pymes-grupo-2.streamlit.app). Para correrlo
+en local:
 
 ```bash
 pip install -r requirements.txt
