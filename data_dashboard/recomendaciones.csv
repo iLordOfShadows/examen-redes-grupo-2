@@ -467,7 +467,7 @@ exotikcl,Exotik,Ropa urbana,Sin ubicación declarada,0.0121,"8 vínculos en com�
 immortalcco,Immortal,Ropa urbana,Santiago,0.0106,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,artmobcl,pagerank_personalizado,todas,9
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,0.0103,"7 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,artmobcl,pagerank_personalizado,todas,10
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,8.0,"8 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,atmosfera.scl,vecinos_comunes,todas,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,atmosfera.scl,vecinos_comunes,todas,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,atmosfera.scl,vecinos_comunes,todas,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,3.0,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,atmosfera.scl,vecinos_comunes,todas,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,3.0,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,atmosfera.scl,vecinos_comunes,todas,4
 morekickscl,More Kicks,Zapatillas,Sin ubicación declarada,3.0,"3 vínculos en común: Bang Gang, Fresh Brand, Exotik",7,False,atmosfera.scl,vecinos_comunes,todas,5
@@ -477,7 +477,7 @@ iamdripping.res,I Am Dripping,Zapatillas,Sin ubicación declarada,2.0,"2 víncul
 mainstar.cl,MainStar,Ropa urbana,Santiago,2.0,"2 vínculos en común: Aise Clothing, Eros Tienda",0,False,atmosfera.scl,vecinos_comunes,todas,9
 massivemarket.cl,Massive Market,Zapatillas,Sin ubicación declarada,2.0,"2 vínculos en común: Eros Tienda, Treino",0,False,atmosfera.scl,vecinos_comunes,todas,10
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,0.2857,"8 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,atmosfera.scl,jaccard,todas,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.2069,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,atmosfera.scl,jaccard,todas,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.2069,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,atmosfera.scl,jaccard,todas,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,0.1,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,atmosfera.scl,jaccard,todas,3
 morekickscl,More Kicks,Zapatillas,Sin ubicación declarada,0.1,"3 vínculos en común: Bang Gang, Fresh Brand, Exotik",7,False,atmosfera.scl,jaccard,todas,4
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,0.0968,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,atmosfera.scl,jaccard,todas,5
@@ -487,7 +487,7 @@ iamdripping.res,I Am Dripping,Zapatillas,Sin ubicación declarada,0.069,"2 vínc
 massivemarket.cl,Massive Market,Zapatillas,Sin ubicación declarada,0.0667,"2 vínculos en común: Eros Tienda, Treino",0,False,atmosfera.scl,jaccard,todas,9
 bovedachile,Bóveda,Ropa urbana,Iquique,0.0645,"2 vínculos en común: Simpl, Eros Tienda",0,False,atmosfera.scl,jaccard,todas,10
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,2.87,"8 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,atmosfera.scl,adamic_adar,todas,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,atmosfera.scl,adamic_adar,todas,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,atmosfera.scl,adamic_adar,todas,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,1.132,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,atmosfera.scl,adamic_adar,todas,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,1.0612,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,atmosfera.scl,adamic_adar,todas,4
 morekickscl,More Kicks,Zapatillas,Sin ubicación declarada,1.042,"3 vínculos en común: Bang Gang, Fresh Brand, Exotik",7,False,atmosfera.scl,adamic_adar,todas,5
@@ -497,7 +497,7 @@ massivemarket.cl,Massive Market,Zapatillas,Sin ubicación declarada,0.7484,"2 v�
 tengu.shirts,Tengu Shirts,Ropa urbana,Sin ubicación declarada,0.7255,"2 vínculos en común: Bang Gang, W Street Co",0,False,atmosfera.scl,adamic_adar,todas,9
 bovedachile,Bóveda,Ropa urbana,Iquique,0.6856,"2 vínculos en común: Simpl, Eros Tienda",0,False,atmosfera.scl,adamic_adar,todas,10
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,2.87,"8 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,atmosfera.scl,adamic_adar,dentro,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,atmosfera.scl,adamic_adar,dentro,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,atmosfera.scl,adamic_adar,dentro,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,1.132,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,atmosfera.scl,adamic_adar,dentro,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,1.0612,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,atmosfera.scl,adamic_adar,dentro,4
 iamdripping.res,I Am Dripping,Zapatillas,Sin ubicación declarada,0.7814,"2 vínculos en común: Más Que Solo Estrellas, Treino",0,False,atmosfera.scl,adamic_adar,dentro,5
@@ -518,7 +518,7 @@ high_end_style._,High End Style,Ropa urbana,Arica,,respaldo: pyme con 2 vínculo
 elevenmarket.cl,Eleven Market,Ropa urbana,Santiago,,respaldo: pyme con 1 vínculo del mismo rubro,2,True,atmosfera.scl,adamic_adar,puente,10
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,0.0099,"8 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,atmosfera.scl,pagerank_personalizado,todas,1
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,0.0088,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,atmosfera.scl,pagerank_personalizado,todas,2
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0082,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,atmosfera.scl,pagerank_personalizado,todas,3
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0082,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,atmosfera.scl,pagerank_personalizado,todas,3
 bovedachile,Bóveda,Ropa urbana,Iquique,0.0053,"2 vínculos en común: Simpl, Eros Tienda",0,False,atmosfera.scl,pagerank_personalizado,todas,4
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,0.0051,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,atmosfera.scl,pagerank_personalizado,todas,5
 morekickscl,More Kicks,Zapatillas,Sin ubicación declarada,0.0045,"3 vínculos en común: Bang Gang, Fresh Brand, Exotik",7,False,atmosfera.scl,pagerank_personalizado,todas,6
@@ -1115,7 +1115,7 @@ oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,0.0219,"2 vínculos en común: 
 greenstatechile,Greenstate,Ropa urbana,Concepción,0.0214,"3 vínculos en común: Simpl, Eros Tienda, Klumb",0,False,bovedachile,pagerank_personalizado,todas,9
 rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,0.0212,"2 vínculos en común: Simpl, Eros Tienda",0,False,bovedachile,pagerank_personalizado,todas,10
 malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,8.0,"8 vínculos en común: Atmósfera, Fresh Brand, Simpl",0,False,bvnggvng.cl,vecinos_comunes,todas,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,vecinos_comunes,todas,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,bvnggvng.cl,vecinos_comunes,todas,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,3.0,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,bvnggvng.cl,vecinos_comunes,todas,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,3.0,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,bvnggvng.cl,vecinos_comunes,todas,4
 bovedachile,Bóveda,Ropa urbana,Iquique,2.0,"2 vínculos en común: Simpl, Eros Tienda",0,False,bvnggvng.cl,vecinos_comunes,todas,5
@@ -1125,7 +1125,7 @@ massivemarket.cl,Massive Market,Zapatillas,Sin ubicación declarada,2.0,"2 vínc
 ambar.gris.decants,Ámbar Gris Decants,Perfumes,Santiago,1.0,1 vínculo en común: Below Apparel,2,False,bvnggvng.cl,vecinos_comunes,todas,9
 bellas_boutique_antofa,Bellas Boutique,Moda femenina,Antofagasta,1.0,1 vínculo en común: Raw District,7,False,bvnggvng.cl,vecinos_comunes,todas,10
 malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,0.2353,"8 vínculos en común: Atmósfera, Fresh Brand, Simpl",0,False,bvnggvng.cl,jaccard,todas,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.1875,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,jaccard,todas,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.1875,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,bvnggvng.cl,jaccard,todas,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,0.0909,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,bvnggvng.cl,jaccard,todas,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,0.0882,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,bvnggvng.cl,jaccard,todas,4
 iamdripping.res,I Am Dripping,Zapatillas,Sin ubicación declarada,0.0625,"2 vínculos en común: Más Que Solo Estrellas, Treino",0,False,bvnggvng.cl,jaccard,todas,5
@@ -1135,7 +1135,7 @@ mainstar.cl,MainStar,Ropa urbana,Santiago,0.0588,"2 vínculos en común: Aise Cl
 somoshustler.cl,Somos Hustler,Ropa urbana,Sin ubicación declarada,0.0323,1 vínculo en común: Treino,0,False,bvnggvng.cl,jaccard,todas,9
 bellas_boutique_antofa,Bellas Boutique,Moda femenina,Antofagasta,0.0312,1 vínculo en común: Raw District,7,False,bvnggvng.cl,jaccard,todas,10
 malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,2.8039,"8 vínculos en común: Atmósfera, Fresh Brand, Simpl",0,False,bvnggvng.cl,adamic_adar,todas,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,adamic_adar,todas,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,bvnggvng.cl,adamic_adar,todas,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,1.132,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,bvnggvng.cl,adamic_adar,todas,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,1.0612,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,bvnggvng.cl,adamic_adar,todas,4
 iamdripping.res,I Am Dripping,Zapatillas,Sin ubicación declarada,0.7814,"2 vínculos en común: Más Que Solo Estrellas, Treino",0,False,bvnggvng.cl,adamic_adar,todas,5
@@ -1145,7 +1145,7 @@ losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.7213,1 vínculo en común: R
 bovedachile,Bóveda,Ropa urbana,Iquique,0.6856,"2 vínculos en común: Simpl, Eros Tienda",0,False,bvnggvng.cl,adamic_adar,todas,9
 mainstar.cl,MainStar,Ropa urbana,Santiago,0.6744,"2 vínculos en común: Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,adamic_adar,todas,10
 malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,2.8039,"8 vínculos en común: Atmósfera, Fresh Brand, Simpl",0,False,bvnggvng.cl,adamic_adar,dentro,1
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,adamic_adar,dentro,2
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,bvnggvng.cl,adamic_adar,dentro,2
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,1.132,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,bvnggvng.cl,adamic_adar,dentro,3
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,1.0612,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,bvnggvng.cl,adamic_adar,dentro,4
 iamdripping.res,I Am Dripping,Zapatillas,Sin ubicación declarada,0.7814,"2 vínculos en común: Más Que Solo Estrellas, Treino",0,False,bvnggvng.cl,adamic_adar,dentro,5
@@ -1166,7 +1166,7 @@ high_end_style._,High End Style,Ropa urbana,Arica,,respaldo: pyme con 2 vínculo
 elevenmarket.cl,Eleven Market,Ropa urbana,Santiago,,respaldo: pyme con 1 vínculo del mismo rubro,2,True,bvnggvng.cl,adamic_adar,puente,10
 malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,0.0158,"8 vínculos en común: Atmósfera, Fresh Brand, Simpl",0,False,bvnggvng.cl,pagerank_personalizado,todas,1
 delmal.clothing,Del Mal Clothing,Ropa urbana,Santiago,0.0083,"3 vínculos en común: Aise Clothing, Kotonaru, W Street Co",0,False,bvnggvng.cl,pagerank_personalizado,todas,2
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0079,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,pagerank_personalizado,todas,3
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0079,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,bvnggvng.cl,pagerank_personalizado,todas,3
 bovedachile,Bóveda,Ropa urbana,Iquique,0.0052,"2 vínculos en común: Simpl, Eros Tienda",0,False,bvnggvng.cl,pagerank_personalizado,todas,4
 klumb.cl,Klumb,Ropa urbana,Los Ángeles,0.0049,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,bvnggvng.cl,pagerank_personalizado,todas,5
 mainstar.cl,MainStar,Ropa urbana,Santiago,0.0043,"2 vínculos en común: Aise Clothing, Eros Tienda",0,False,bvnggvng.cl,pagerank_personalizado,todas,6
@@ -1759,8 +1759,8 @@ cervezabordelago,Cerveza Bordelago,Cerveza artesanal,Puerto Varas,0.0102,cercana
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.0097,cercana en la red (paseo aleatorio),3,False,campoymar_chiloe,pagerank_personalizado,todas,8
 elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,0.008,cercana en la red (paseo aleatorio),3,False,campoymar_chiloe,pagerank_personalizado,todas,9
 chilcotejidos,Chilco Tejidos,Artesanía textil,Coyhaique,0.0076,cercana en la red (paseo aleatorio),5,False,campoymar_chiloe,pagerank_personalizado,todas,10
-elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,cerveceriakross,vecinos_comunes,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,cerveceriakross,vecinos_comunes,todas,2
+elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,cerveceriakross,vecinos_comunes,todas,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,cerveceriakross,vecinos_comunes,todas,2
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: Cervecería Viralata,3,False,cerveceriakross,vecinos_comunes,todas,3
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: Cervecería Viralata,6,False,cerveceriakross,vecinos_comunes,todas,4
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,1.0,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,vecinos_comunes,todas,5
@@ -1769,8 +1769,8 @@ cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,1.0,1 vínculo en comú
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.0,1 vínculo en común: Cerveza Bordelago,3,False,cerveceriakross,vecinos_comunes,todas,8
 el_growler,El Growler,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: Cervecería Viralata,3,False,cerveceriakross,vecinos_comunes,todas,9
 kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: Cerveza Bordelago,3,False,cerveceriakross,vecinos_comunes,todas,10
-elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,0.4286,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,cerveceriakross,jaccard,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.2857,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,cerveceriakross,jaccard,todas,2
+elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,0.4286,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,cerveceriakross,jaccard,todas,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.2857,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,cerveceriakross,jaccard,todas,2
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.25,1 vínculo en común: Cervecería Viralata,6,False,cerveceriakross,jaccard,todas,3
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,0.25,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,jaccard,todas,4
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.25,1 vínculo en común: Cerveza Bordelago,3,False,cerveceriakross,jaccard,todas,5
@@ -1779,8 +1779,8 @@ kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.1667,1 víncul
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.1429,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,jaccard,todas,8
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.1429,1 vínculo en común: Cervecería Viralata,3,False,cerveceriakross,jaccard,todas,9
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.125,1 vínculo en común: Cervecería Viralata,3,False,cerveceriakross,jaccard,todas,10
-elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,cerveceriakross,adamic_adar,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,cerveceriakross,adamic_adar,todas,2
+elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,cerveceriakross,adamic_adar,todas,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,cerveceriakross,adamic_adar,todas,2
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.5581,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,adamic_adar,todas,3
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,0.5581,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,adamic_adar,todas,4
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,0.5581,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,adamic_adar,todas,5
@@ -1789,8 +1789,8 @@ cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.5139,1 vínculo en com
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,cerveceriakross,adamic_adar,todas,8
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.5139,1 vínculo en común: Cervecería Viralata,3,False,cerveceriakross,adamic_adar,todas,9
 kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,cerveceriakross,adamic_adar,todas,10
-elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,cerveceriakross,adamic_adar,dentro,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,cerveceriakross,adamic_adar,dentro,2
+elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,cerveceriakross,adamic_adar,dentro,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,cerveceriakross,adamic_adar,dentro,2
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.5581,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,adamic_adar,dentro,3
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,0.5581,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,adamic_adar,dentro,4
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,0.5581,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,adamic_adar,dentro,5
@@ -1809,8 +1809,8 @@ humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cerveceriakross,adamic_adar,puente,8
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cerveceriakross,adamic_adar,puente,9
 eros.tienda_,Eros Tienda,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 18 vínculos,0,True,cerveceriakross,adamic_adar,puente,10
-elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,0.0746,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,cerveceriakross,pagerank_personalizado,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.0586,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,cerveceriakross,pagerank_personalizado,todas,2
+elregresobeer,El Regreso Beer,Cerveza artesanal,Valdivia,0.0746,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,cerveceriakross,pagerank_personalizado,todas,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.0586,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,cerveceriakross,pagerank_personalizado,todas,2
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.0543,1 vínculo en común: Cervecería Viralata,3,False,cerveceriakross,pagerank_personalizado,todas,3
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.0446,1 vínculo en común: Cerveza Trippy,3,False,cerveceriakross,pagerank_personalizado,todas,4
 kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.0423,1 vínculo en común: Cerveza Bordelago,3,False,cerveceriakross,pagerank_personalizado,todas,5
@@ -2178,41 +2178,41 @@ barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.0165,cercana en la red (paseo 
 kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.0139,cercana en la red (paseo aleatorio),3,False,cervezatoten,pagerank_personalizado,todas,8
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.011,cercana en la red (paseo aleatorio),3,False,cervezatoten,pagerank_personalizado,todas,9
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.0086,cercana en la red (paseo aleatorio),3,False,cervezatoten,pagerank_personalizado,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezatrippy,vecinos_comunes,todas,1
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezatrippy,vecinos_comunes,todas,1
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,2.0,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,vecinos_comunes,todas,2
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,vecinos_comunes,todas,3
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,vecinos_comunes,todas,3
 stratobeerhouse,Strato Beer House,Restaurantes y bares,Concepción,2.0,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,vecinos_comunes,todas,4
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,vecinos_comunes,todas,5
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,vecinos_comunes,todas,5
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.0,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,vecinos_comunes,todas,6
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.0,1 vínculo en común: Cerveza Bordelago,3,False,cervezatrippy,vecinos_comunes,todas,7
 el_growler,El Growler,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,vecinos_comunes,todas,8
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,,respaldo: pyme con 6 vínculos del mismo rubro,3,True,cervezatrippy,vecinos_comunes,todas,9
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,,respaldo: pyme con 2 vínculos del mismo rubro,6,True,cervezatrippy,vecinos_comunes,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.3,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezatrippy,jaccard,todas,1
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.3,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezatrippy,jaccard,todas,1
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,0.2857,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,jaccard,todas,2
 stratobeerhouse,Strato Beer House,Restaurantes y bares,Concepción,0.2857,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,jaccard,todas,3
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.25,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,jaccard,todas,4
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.2,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,jaccard,todas,5
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.25,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,jaccard,todas,4
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.2,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,jaccard,todas,5
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.1429,1 vínculo en común: Cerveza Bordelago,3,False,cervezatrippy,jaccard,todas,6
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.125,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,jaccard,todas,7
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.1,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,jaccard,todas,8
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,,respaldo: pyme con 6 vínculos del mismo rubro,3,True,cervezatrippy,jaccard,todas,9
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,,respaldo: pyme con 2 vínculos del mismo rubro,6,True,cervezatrippy,jaccard,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.938,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezatrippy,adamic_adar,todas,1
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.938,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezatrippy,adamic_adar,todas,1
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,1.3427,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,adamic_adar,todas,2
 stratobeerhouse,Strato Beer House,Restaurantes y bares,Concepción,1.3427,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,adamic_adar,todas,3
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,adamic_adar,todas,4
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,adamic_adar,todas,5
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,adamic_adar,todas,4
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,adamic_adar,todas,5
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.5139,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,adamic_adar,todas,6
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,cervezatrippy,adamic_adar,todas,7
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.5139,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,adamic_adar,todas,8
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,,respaldo: pyme con 6 vínculos del mismo rubro,3,True,cervezatrippy,adamic_adar,todas,9
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,,respaldo: pyme con 2 vínculos del mismo rubro,6,True,cervezatrippy,adamic_adar,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.938,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezatrippy,adamic_adar,dentro,1
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.938,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezatrippy,adamic_adar,dentro,1
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,1.3427,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,adamic_adar,dentro,2
 stratobeerhouse,Strato Beer House,Restaurantes y bares,Concepción,1.3427,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,adamic_adar,dentro,3
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,adamic_adar,dentro,4
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,adamic_adar,dentro,5
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,adamic_adar,dentro,4
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,adamic_adar,dentro,5
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.5139,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,adamic_adar,dentro,6
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,cervezatrippy,adamic_adar,dentro,7
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.5139,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,adamic_adar,dentro,8
@@ -2229,18 +2229,18 @@ sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,c
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cervezatrippy,adamic_adar,puente,9
 eros.tienda_,Eros Tienda,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 18 vínculos,0,True,cervezatrippy,adamic_adar,puente,10
 stratobeerhouse,Strato Beer House,Restaurantes y bares,Concepción,0.0526,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,pagerank_personalizado,todas,1
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.0484,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezatrippy,pagerank_personalizado,todas,2
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.0415,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,pagerank_personalizado,todas,3
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.0484,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezatrippy,pagerank_personalizado,todas,2
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.0415,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,pagerank_personalizado,todas,3
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,0.0391,"2 vínculos en común: Cerveza Fuzz, Cerveza Toten",3,False,cervezatrippy,pagerank_personalizado,todas,4
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.0362,cercana en la red (paseo aleatorio),3,False,cervezatrippy,pagerank_personalizado,todas,5
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.0306,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,cervezatrippy,pagerank_personalizado,todas,6
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.0306,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,cervezatrippy,pagerank_personalizado,todas,6
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.0242,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,pagerank_personalizado,todas,7
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.0188,1 vínculo en común: Cerveza Bordelago,3,False,cervezatrippy,pagerank_personalizado,todas,8
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.0146,1 vínculo en común: El Regreso Beer,3,False,cervezatrippy,pagerank_personalizado,todas,9
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.0065,cercana en la red (paseo aleatorio),6,False,cervezatrippy,pagerank_personalizado,todas,10
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,cervezaviralata,vecinos_comunes,todas,1
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,3.0,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezaviralata,vecinos_comunes,todas,2
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,vecinos_comunes,todas,3
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,3.0,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezaviralata,vecinos_comunes,todas,2
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,cervezaviralata,vecinos_comunes,todas,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,2.0,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,vecinos_comunes,todas,4
 camonttemuco,Camont,Automotriz,Temuco,1.0,1 vínculo en común: Cerveza Totem,3,False,cervezaviralata,vecinos_comunes,todas,5
 hereje.roasters,Hereje Coffee Roasters,Cafetería y pastelería,Villa Alemana,1.0,1 vínculo en común: Cerveza Bundor,6,False,cervezaviralata,vecinos_comunes,todas,6
@@ -2249,8 +2249,8 @@ cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 v
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,cervezaviralata,vecinos_comunes,todas,9
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,,respaldo: pyme con 2 vínculos del mismo rubro,3,True,cervezaviralata,vecinos_comunes,todas,10
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.4286,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,cervezaviralata,jaccard,todas,1
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.375,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,jaccard,todas,2
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.3,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezaviralata,jaccard,todas,3
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.375,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,cervezaviralata,jaccard,todas,2
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.3,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezaviralata,jaccard,todas,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.2857,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,jaccard,todas,4
 camonttemuco,Camont,Automotriz,Temuco,0.1429,1 vínculo en común: Cerveza Totem,3,False,cervezaviralata,jaccard,todas,5
 hereje.roasters,Hereje Coffee Roasters,Cafetería y pastelería,Villa Alemana,0.125,1 vínculo en común: Cerveza Bundor,6,False,cervezaviralata,jaccard,todas,6
@@ -2258,9 +2258,9 @@ cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 vínculos del mismo rubro,3,True,cervezaviralata,jaccard,todas,8
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,cervezaviralata,jaccard,todas,9
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,,respaldo: pyme con 2 vínculos del mismo rubro,3,True,cervezaviralata,jaccard,todas,10
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.938,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezaviralata,adamic_adar,todas,1
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.938,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezaviralata,adamic_adar,todas,1
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.6933,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,cervezaviralata,adamic_adar,todas,2
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,adamic_adar,todas,3
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,cervezaviralata,adamic_adar,todas,3
 hereje.roasters,Hereje Coffee Roasters,Cafetería y pastelería,Villa Alemana,1.4427,1 vínculo en común: Cerveza Bundor,6,False,cervezaviralata,adamic_adar,todas,4
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.072,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,adamic_adar,todas,5
 camonttemuco,Camont,Automotriz,Temuco,0.5581,1 vínculo en común: Cerveza Totem,3,False,cervezaviralata,adamic_adar,todas,6
@@ -2268,9 +2268,9 @@ cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 vínculos del mismo rubro,3,True,cervezaviralata,adamic_adar,todas,8
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,cervezaviralata,adamic_adar,todas,9
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,,respaldo: pyme con 2 vínculos del mismo rubro,3,True,cervezaviralata,adamic_adar,todas,10
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.938,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezaviralata,adamic_adar,dentro,1
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.938,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezaviralata,adamic_adar,dentro,1
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.6933,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,cervezaviralata,adamic_adar,dentro,2
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,adamic_adar,dentro,3
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,cervezaviralata,adamic_adar,dentro,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.072,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,adamic_adar,dentro,4
 camonttemuco,Camont,Automotriz,Temuco,0.5581,1 vínculo en común: Cerveza Totem,3,False,cervezaviralata,adamic_adar,dentro,5
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos del mismo rubro,3,True,cervezaviralata,adamic_adar,dentro,6
@@ -2288,8 +2288,8 @@ humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cervezaviralata,adamic_adar,puente,8
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cervezaviralata,adamic_adar,puente,9
 eros.tienda_,Eros Tienda,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 18 vínculos,0,True,cervezaviralata,adamic_adar,puente,10
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.0458,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,pagerank_personalizado,todas,1
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.0363,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Cervecería Kross",3,False,cervezaviralata,pagerank_personalizado,todas,2
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.0458,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,cervezaviralata,pagerank_personalizado,todas,1
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.0363,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Cervecería Kross",3,False,cervezaviralata,pagerank_personalizado,todas,2
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.0291,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,cervezaviralata,pagerank_personalizado,todas,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.0252,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,cervezaviralata,pagerank_personalizado,todas,4
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.0184,cercana en la red (paseo aleatorio),3,False,cervezaviralata,pagerank_personalizado,todas,5
@@ -2478,7 +2478,7 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.024,"2 vínculos en común: Old
 below_apparel,Below Apparel,Ropa urbana,Santiago,0.0235,"2 vínculos en común: Old Tree Jeans, Malibu Store",0,False,circachile,pagerank_personalizado,todas,8
 wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,0.023,1 vínculo en común: Del Mal Clothing,0,False,circachile,pagerank_personalizado,todas,9
 humanmob,Human Mob,Ropa urbana,Santiago,0.0223,1 vínculo en común: Old Tree Jeans,0,False,circachile,pagerank_personalizado,todas,10
-creamchic__,Creamchic,Belleza,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,clemy.cl,vecinos_comunes,todas,1
+creamchic__,Creamchic,Belleza,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,clemy.cl,vecinos_comunes,todas,1
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Ocean Silver, Cameron Boutique",1,False,clemy.cl,vecinos_comunes,todas,2
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Cameron Boutique, Namasté Silver",1,False,clemy.cl,vecinos_comunes,todas,3
 dearco.cl,Dearco,Joyería,Sin ubicación declarada,2.0,"2 vínculos en común: Ocean Silver, Divain",1,False,clemy.cl,vecinos_comunes,todas,4
@@ -2490,7 +2490,7 @@ greenstatechile,Greenstate,Ropa urbana,Concepción,1.0,1 vínculo en común: Alb
 lucete_cl,Lúcete,Moda femenina,Santiago,1.0,1 vínculo en común: Soré,1,False,clemy.cl,vecinos_comunes,todas,10
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,0.5,"3 vínculos en común: Soré, Ocean Silver, Cameron Boutique",1,False,clemy.cl,jaccard,todas,1
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,0.4286,"3 vínculos en común: Soré, Cameron Boutique, Namasté Silver",1,False,clemy.cl,jaccard,todas,2
-creamchic__,Creamchic,Belleza,Sin ubicación declarada,0.3333,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,clemy.cl,jaccard,todas,3
+creamchic__,Creamchic,Belleza,Sin ubicación declarada,0.3333,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,clemy.cl,jaccard,todas,3
 dearco.cl,Dearco,Joyería,Sin ubicación declarada,0.3333,"2 vínculos en común: Ocean Silver, Divain",1,False,clemy.cl,jaccard,todas,4
 mikora.cl,Mikora,Joyería,Talca,0.3333,"2 vínculos en común: Ocean Silver, Alba",1,False,clemy.cl,jaccard,todas,5
 depayser.cl,Dépayser,Moda femenina,Los Vilos,0.2857,"2 vínculos en común: Soré, Namasté Silver",1,False,clemy.cl,jaccard,todas,6
@@ -2499,7 +2499,7 @@ cmoran_shoes,C/Moran,Moda femenina,Sin ubicación declarada,0.1667,1 vínculo en
 lucete_cl,Lúcete,Moda femenina,Santiago,0.1667,1 vínculo en común: Soré,1,False,clemy.cl,jaccard,todas,9
 matildamatus.cl,Matilda Matus,Moda femenina,Santiago,0.1667,1 vínculo en común: Cameron Boutique,1,False,clemy.cl,jaccard,todas,10
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,1.5142,"3 vínculos en común: Soré, Cameron Boutique, Namasté Silver",1,False,clemy.cl,adamic_adar,todas,1
-creamchic__,Creamchic,Belleza,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,clemy.cl,adamic_adar,todas,2
+creamchic__,Creamchic,Belleza,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,clemy.cl,adamic_adar,todas,2
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,1.3271,"3 vínculos en común: Soré, Ocean Silver, Cameron Boutique",1,False,clemy.cl,adamic_adar,todas,3
 depayser.cl,Dépayser,Moda femenina,Los Vilos,1.0003,"2 vínculos en común: Soré, Namasté Silver",1,False,clemy.cl,adamic_adar,todas,4
 mikora.cl,Mikora,Joyería,Talca,0.9924,"2 vínculos en común: Ocean Silver, Alba",1,False,clemy.cl,adamic_adar,todas,5
@@ -2509,7 +2509,7 @@ greenstatechile,Greenstate,Ropa urbana,Concepción,0.5581,1 vínculo en común: 
 matildamatus.cl,Matilda Matus,Moda femenina,Santiago,0.5139,1 vínculo en común: Cameron Boutique,1,False,clemy.cl,adamic_adar,todas,9
 magnate.cl,Magnate,Joyería,Santiago,0.4343,1 vínculo en común: Ocean Silver,2,False,clemy.cl,adamic_adar,todas,10
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,1.5142,"3 vínculos en común: Soré, Cameron Boutique, Namasté Silver",1,False,clemy.cl,adamic_adar,dentro,1
-creamchic__,Creamchic,Belleza,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,clemy.cl,adamic_adar,dentro,2
+creamchic__,Creamchic,Belleza,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,clemy.cl,adamic_adar,dentro,2
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,1.3271,"3 vínculos en común: Soré, Ocean Silver, Cameron Boutique",1,False,clemy.cl,adamic_adar,dentro,3
 depayser.cl,Dépayser,Moda femenina,Los Vilos,1.0003,"2 vínculos en común: Soré, Namasté Silver",1,False,clemy.cl,adamic_adar,dentro,4
 mikora.cl,Mikora,Joyería,Talca,0.9924,"2 vínculos en común: Ocean Silver, Alba",1,False,clemy.cl,adamic_adar,dentro,5
@@ -2528,7 +2528,7 @@ bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 3
 atmosfera.scl,Atmósfera,Ropa urbana,Santiago,,respaldo: pyme con 28 vínculos,0,True,clemy.cl,adamic_adar,puente,8
 nubebrand,Nube Brand,Ropa urbana,Santiago,,respaldo: pyme con 27 vínculos,0,True,clemy.cl,adamic_adar,puente,9
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 21 vínculos,0,True,clemy.cl,adamic_adar,puente,10
-creamchic__,Creamchic,Belleza,Sin ubicación declarada,0.0314,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,clemy.cl,pagerank_personalizado,todas,1
+creamchic__,Creamchic,Belleza,Sin ubicación declarada,0.0314,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,clemy.cl,pagerank_personalizado,todas,1
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,0.0295,"3 vínculos en común: Soré, Cameron Boutique, Namasté Silver",1,False,clemy.cl,pagerank_personalizado,todas,2
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,0.0241,"3 vínculos en común: Soré, Ocean Silver, Cameron Boutique",1,False,clemy.cl,pagerank_personalizado,todas,3
 radiant.cl,Radiant,Moda femenina,Santiago,0.024,1 vínculo en común: Soré,1,False,clemy.cl,pagerank_personalizado,todas,4
@@ -2598,7 +2598,7 @@ depayser.cl,Dépayser,Moda femenina,Los Vilos,,respaldo: pyme con 3 vínculos de
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,,respaldo: pyme con 3 vínculos del mismo rubro,1,True,cmoran_shoes,pagerank_personalizado,todas,8
 bellas_boutique_antofa,Bellas Boutique,Moda femenina,Antofagasta,,respaldo: pyme con 2 vínculos del mismo rubro,7,True,cmoran_shoes,pagerank_personalizado,todas,9
 bellarose.cl_,Bella Rosé,Moda femenina,Antofagasta,,respaldo: pyme con 1 vínculo del mismo rubro,7,True,cmoran_shoes,pagerank_personalizado,todas,10
-clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,creamchic__,vecinos_comunes,todas,1
+clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,creamchic__,vecinos_comunes,todas,1
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,3.0,"3 vínculos en común: Soré, Cameron Boutique, Radiant",1,False,creamchic__,vecinos_comunes,todas,2
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,2.0,"2 vínculos en común: Soré, Cameron Boutique",1,False,creamchic__,vecinos_comunes,todas,3
 miacalzaddos,MIA Calzado,Moda femenina,Sin ubicación declarada,2.0,"2 vínculos en común: Soré, Radiant",1,False,creamchic__,vecinos_comunes,todas,4
@@ -2609,7 +2609,7 @@ cmoran_shoes,C/Moran,Moda femenina,Sin ubicación declarada,1.0,1 vínculo en co
 dearco.cl,Dearco,Joyería,Sin ubicación declarada,1.0,1 vínculo en común: Divain,1,False,creamchic__,vecinos_comunes,todas,9
 depayser.cl,Dépayser,Moda femenina,Los Vilos,1.0,1 vínculo en común: Soré,1,False,creamchic__,vecinos_comunes,todas,10
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,0.4286,"3 vínculos en común: Soré, Cameron Boutique, Radiant",1,False,creamchic__,jaccard,todas,1
-clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,0.3333,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,creamchic__,jaccard,todas,2
+clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,0.3333,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,creamchic__,jaccard,todas,2
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,0.2857,"2 vínculos en común: Soré, Cameron Boutique",1,False,creamchic__,jaccard,todas,3
 miacalzaddos,MIA Calzado,Moda femenina,Sin ubicación declarada,0.25,"2 vínculos en común: Soré, Radiant",1,False,creamchic__,jaccard,todas,4
 bla.tienda,Tienda Bla,Moda femenina,Santiago,0.1667,1 vínculo en común: Radiant,1,False,creamchic__,jaccard,todas,5
@@ -2620,7 +2620,7 @@ moika.cl,Moika,Moda femenina,V Región,0.1667,1 vínculo en común: Soré,1,Fals
 dearco.cl,Dearco,Joyería,Sin ubicación declarada,0.1429,1 vínculo en común: Divain,1,False,creamchic__,jaccard,todas,10
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,1.4509,"3 vínculos en común: Soré, Cameron Boutique, Radiant",1,False,creamchic__,adamic_adar,todas,1
 glopcosmetics,Glop Cosmetics,Belleza,Talagante,1.4427,1 vínculo en común: LUM Natural Care,1,False,creamchic__,adamic_adar,todas,2
-clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,creamchic__,adamic_adar,todas,3
+clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,creamchic__,adamic_adar,todas,3
 miacalzaddos,MIA Calzado,Moda femenina,Sin ubicación declarada,0.937,"2 vínculos en común: Soré, Radiant",1,False,creamchic__,adamic_adar,todas,4
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,0.8928,"2 vínculos en común: Soré, Cameron Boutique",1,False,creamchic__,adamic_adar,todas,5
 oceansilvercl,Ocean Silver,Joyería,San Felipe,0.8928,"2 vínculos en común: Soré, Divain",1,False,creamchic__,adamic_adar,todas,6
@@ -2630,7 +2630,7 @@ dearco.cl,Dearco,Joyería,Sin ubicación declarada,0.5139,1 vínculo en común: 
 matildamatus.cl,Matilda Matus,Moda femenina,Santiago,0.5139,1 vínculo en común: Cameron Boutique,1,False,creamchic__,adamic_adar,todas,10
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,1.4509,"3 vínculos en común: Soré, Cameron Boutique, Radiant",1,False,creamchic__,adamic_adar,dentro,1
 glopcosmetics,Glop Cosmetics,Belleza,Talagante,1.4427,1 vínculo en común: LUM Natural Care,1,False,creamchic__,adamic_adar,dentro,2
-clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,creamchic__,adamic_adar,dentro,3
+clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,1.4067,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,creamchic__,adamic_adar,dentro,3
 miacalzaddos,MIA Calzado,Moda femenina,Sin ubicación declarada,0.937,"2 vínculos en común: Soré, Radiant",1,False,creamchic__,adamic_adar,dentro,4
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,0.8928,"2 vínculos en común: Soré, Cameron Boutique",1,False,creamchic__,adamic_adar,dentro,5
 oceansilvercl,Ocean Silver,Joyería,San Felipe,0.8928,"2 vínculos en común: Soré, Divain",1,False,creamchic__,adamic_adar,dentro,6
@@ -2649,7 +2649,7 @@ humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,creamchic__,adamic_adar,puente,9
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,creamchic__,adamic_adar,puente,10
 oceansilvercl,Ocean Silver,Joyería,San Felipe,0.045,"2 vínculos en común: Soré, Divain",1,False,creamchic__,pagerank_personalizado,todas,1
-clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,0.0314,"3 vínculos en común: Soré, Divain, Cameron Boutique",1,False,creamchic__,pagerank_personalizado,todas,2
+clemy.cl,Clemy,Moda femenina,Sin ubicación declarada,0.0314,"3 vínculos en común: Soré, Cameron Boutique, Divain",1,False,creamchic__,pagerank_personalizado,todas,2
 origenonline.cl,Origen Bikinis,Moda femenina,Sin ubicación declarada,0.028,"3 vínculos en común: Soré, Cameron Boutique, Radiant",1,False,creamchic__,pagerank_personalizado,todas,3
 miacalzaddos,MIA Calzado,Moda femenina,Sin ubicación declarada,0.0277,"2 vínculos en común: Soré, Radiant",1,False,creamchic__,pagerank_personalizado,todas,4
 glopcosmetics,Glop Cosmetics,Belleza,Talagante,0.0232,1 vínculo en común: LUM Natural Care,1,False,creamchic__,pagerank_personalizado,todas,5
@@ -2658,43 +2658,43 @@ byalba.cl,Alba,Ropa urbana,Sin ubicación declarada,0.02,1 vínculo en común: S
 heybonnie.cl,Hey Bonnie,Moda femenina,Sin ubicación declarada,0.0198,"2 vínculos en común: Soré, Cameron Boutique",1,False,creamchic__,pagerank_personalizado,todas,8
 namastesilver.cl,Namasté Silver,Joyería,Sin ubicación declarada,0.0175,cercana en la red (paseo aleatorio),1,False,creamchic__,pagerank_personalizado,todas,9
 depayser.cl,Dépayser,Moda femenina,Los Vilos,0.0125,1 vínculo en común: Soré,1,False,creamchic__,pagerank_personalizado,todas,10
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,1
-nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,2
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,3
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,1
+nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,2
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,3
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,3.0,"3 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,vecinos_comunes,todas,4
 decantstalca_cl,Decants Talca,Perfumes,Talca,3.0,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,cruzyvalencia,vecinos_comunes,todas,5
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,3.0,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,vecinos_comunes,todas,6
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,7
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,7
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,8
 magnate.cl,Magnate,Joyería,Santiago,2.0,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,vecinos_comunes,todas,9
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,2.0,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,cruzyvalencia,vecinos_comunes,todas,10
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.5714,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,1
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.5714,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,2
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.5714,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,1
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.5714,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,2
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.5,"3 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,jaccard,todas,3
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.4444,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,4
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.4444,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,4
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,0.4286,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,jaccard,todas,5
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.375,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,cruzyvalencia,jaccard,todas,6
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.3333,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,jaccard,todas,7
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.3333,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,jaccard,todas,8
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.3333,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,cruzyvalencia,jaccard,todas,8
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.25,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,cruzyvalencia,jaccard,todas,9
 elevenmarket.cl,Eleven Market,Ropa urbana,Santiago,0.1667,1 vínculo en común: Deluxe Perfumes,2,False,cruzyvalencia,jaccard,todas,10
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,1
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,2
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,3
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,1
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,2
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,3
 decantstalca_cl,Decants Talca,Perfumes,Talca,1.4173,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,cruzyvalencia,adamic_adar,todas,4
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,1.1858,"3 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,adamic_adar,todas,5
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,1.1858,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,adamic_adar,todas,6
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,adamic_adar,todas,7
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,cruzyvalencia,adamic_adar,todas,7
 magnate.cl,Magnate,Joyería,Santiago,0.796,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,adamic_adar,todas,8
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.796,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,cruzyvalencia,adamic_adar,todas,9
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,todas,10
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,1
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,2
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,3
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,1
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,2
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,3
 decantstalca_cl,Decants Talca,Perfumes,Talca,1.4173,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,cruzyvalencia,adamic_adar,dentro,4
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,1.1858,"3 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,adamic_adar,dentro,5
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,1.1858,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfumoon",2,False,cruzyvalencia,adamic_adar,dentro,6
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,7
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,7
 magnate.cl,Magnate,Joyería,Santiago,0.796,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,8
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.796,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,cruzyvalencia,adamic_adar,dentro,9
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,adamic_adar,dentro,10
@@ -2708,11 +2708,11 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,,respaldo: pyme con 20 vínculos,
 humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cruzyvalencia,adamic_adar,puente,8
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cruzyvalencia,adamic_adar,puente,9
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,cruzyvalencia,adamic_adar,puente,10
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.0294,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0272,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,2
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.0294,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,1
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0272,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,2
 magnate.cl,Magnate,Joyería,Santiago,0.0267,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,3
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0262,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0212,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,5
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0262,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0212,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,cruzyvalencia,pagerank_personalizado,todas,5
 perfuma.cl,Perfuma,Perfumes,Santiago,0.0189,1 vínculo en común: Elite Perfumes,2,False,cruzyvalencia,pagerank_personalizado,todas,6
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.0183,1 vínculo en común: Santiago Perfumes,2,False,cruzyvalencia,pagerank_personalizado,todas,7
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.0171,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,cruzyvalencia,pagerank_personalizado,todas,8
@@ -3080,7 +3080,7 @@ decantstalca_cl,Decants Talca,Perfumes,Talca,3.0,"3 vínculos en común: Ámbar 
 magnate.cl,Magnate,Joyería,Santiago,3.0,"3 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Los Perfumeros",2,False,deluxeperfumes.cl,vecinos_comunes,todas,2
 perfuma.cl,Perfuma,Perfumes,Santiago,3.0,"3 vínculos en común: Elite Perfumes, Sairam Perfumes, Perfumes Agustín",2,False,deluxeperfumes.cl,vecinos_comunes,todas,3
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Santiago Perfumes, Los Perfumeros, Nicho Store",2,False,deluxeperfumes.cl,vecinos_comunes,todas,4
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,deluxeperfumes.cl,vecinos_comunes,todas,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,deluxeperfumes.cl,vecinos_comunes,todas,5
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,2.0,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,deluxeperfumes.cl,vecinos_comunes,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0,1 vínculo en común: Elite Perfumes,2,False,deluxeperfumes.cl,vecinos_comunes,todas,7
 below_apparel,Below Apparel,Ropa urbana,Santiago,1.0,1 vínculo en común: Ámbar Gris Decants,0,False,deluxeperfumes.cl,vecinos_comunes,todas,8
@@ -3089,7 +3089,7 @@ rawdistrict.cl,Raw District,Ropa urbana,Sin ubicación declarada,1.0,1 vínculo 
 perfuma.cl,Perfuma,Perfumes,Santiago,0.2143,"3 vínculos en común: Elite Perfumes, Sairam Perfumes, Perfumes Agustín",2,False,deluxeperfumes.cl,jaccard,todas,1
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.2,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,deluxeperfumes.cl,jaccard,todas,2
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.2,"3 vínculos en común: Santiago Perfumes, Los Perfumeros, Nicho Store",2,False,deluxeperfumes.cl,jaccard,todas,3
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.1875,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,deluxeperfumes.cl,jaccard,todas,4
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.1875,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,deluxeperfumes.cl,jaccard,todas,4
 magnate.cl,Magnate,Joyería,Santiago,0.1667,"3 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Los Perfumeros",2,False,deluxeperfumes.cl,jaccard,todas,5
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.1333,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,deluxeperfumes.cl,jaccard,todas,6
 lujo_esencial_cl,Lujo Esencial,Perfumes,Sin ubicación declarada,0.0714,1 vínculo en común: Perfumoon,9,False,deluxeperfumes.cl,jaccard,todas,7
@@ -3100,7 +3100,7 @@ perfuma.cl,Perfuma,Perfumes,Santiago,1.7216,"3 vínculos en común: Elite Perfum
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,1.5523,"3 vínculos en común: Santiago Perfumes, Los Perfumeros, Nicho Store",2,False,deluxeperfumes.cl,adamic_adar,todas,2
 decantstalca_cl,Decants Talca,Perfumes,Talca,1.4173,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,deluxeperfumes.cl,adamic_adar,todas,3
 magnate.cl,Magnate,Joyería,Santiago,1.3099,"3 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Los Perfumeros",2,False,deluxeperfumes.cl,adamic_adar,todas,4
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,deluxeperfumes.cl,adamic_adar,todas,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,deluxeperfumes.cl,adamic_adar,todas,5
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.796,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,deluxeperfumes.cl,adamic_adar,todas,6
 rawdistrict.cl,Raw District,Ropa urbana,Sin ubicación declarada,0.5139,1 vínculo en común: Los Perfumeros,7,False,deluxeperfumes.cl,adamic_adar,todas,7
 lujo_esencial_cl,Lujo Esencial,Perfumes,Sin ubicación declarada,0.417,1 vínculo en común: Perfumoon,9,False,deluxeperfumes.cl,adamic_adar,todas,8
@@ -3110,7 +3110,7 @@ perfuma.cl,Perfuma,Perfumes,Santiago,1.7216,"3 vínculos en común: Elite Perfum
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,1.5523,"3 vínculos en común: Santiago Perfumes, Los Perfumeros, Nicho Store",2,False,deluxeperfumes.cl,adamic_adar,dentro,2
 decantstalca_cl,Decants Talca,Perfumes,Talca,1.4173,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,deluxeperfumes.cl,adamic_adar,dentro,3
 magnate.cl,Magnate,Joyería,Santiago,1.3099,"3 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Los Perfumeros",2,False,deluxeperfumes.cl,adamic_adar,dentro,4
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,deluxeperfumes.cl,adamic_adar,dentro,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,deluxeperfumes.cl,adamic_adar,dentro,5
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.796,"2 vínculos en común: Ámbar Gris Decants, Perfumoon",2,False,deluxeperfumes.cl,adamic_adar,dentro,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.3789,1 vínculo en común: Elite Perfumes,2,False,deluxeperfumes.cl,adamic_adar,dentro,7
 rawdistrict.cl,Raw District,Ropa urbana,Sin ubicación declarada,0.5139,1 vínculo en común: Los Perfumeros,7,False,deluxeperfumes.cl,adamic_adar,puente,1
@@ -3124,7 +3124,7 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,,respaldo: pyme con 20 vínculos,
 humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,deluxeperfumes.cl,adamic_adar,puente,9
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,deluxeperfumes.cl,adamic_adar,puente,10
 magnate.cl,Magnate,Joyería,Santiago,0.0247,"3 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Los Perfumeros",2,False,deluxeperfumes.cl,pagerank_personalizado,todas,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.024,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,deluxeperfumes.cl,pagerank_personalizado,todas,2
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.024,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,deluxeperfumes.cl,pagerank_personalizado,todas,2
 perfuma.cl,Perfuma,Perfumes,Santiago,0.022,"3 vínculos en común: Elite Perfumes, Sairam Perfumes, Perfumes Agustín",2,False,deluxeperfumes.cl,pagerank_personalizado,todas,3
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.0179,"3 vínculos en común: Santiago Perfumes, Los Perfumeros, Nicho Store",2,False,deluxeperfumes.cl,pagerank_personalizado,todas,4
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.0158,"3 vínculos en común: Ámbar Gris Decants, Perfumoon, Basthi Fragrance",2,False,deluxeperfumes.cl,pagerank_personalizado,todas,5
@@ -3599,7 +3599,7 @@ blackcoffee.ccp,Black Coffee Roaster,Cafetería y pastelería,Concepción,0.0076
 bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,0.0,cercana en la red (paseo aleatorio),0,False,elperdonhelados,pagerank_personalizado,todas,9
 nubebrand,Nube Brand,Ropa urbana,Santiago,0.0,cercana en la red (paseo aleatorio),0,False,elperdonhelados,pagerank_personalizado,todas,10
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,5.0,"5 vínculos en común: Cervecería Viralata, Cerveza Totem, El Growler",3,False,elregresobeer,vecinos_comunes,todas,1
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,3.0,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,elregresobeer,vecinos_comunes,todas,2
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,3.0,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,elregresobeer,vecinos_comunes,todas,2
 camonttemuco,Camont,Automotriz,Temuco,1.0,1 vínculo en común: Cerveza Totem,3,False,elregresobeer,vecinos_comunes,todas,3
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: Cervecería Viralata,6,False,elregresobeer,vecinos_comunes,todas,4
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,1.0,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,vecinos_comunes,todas,5
@@ -3609,7 +3609,7 @@ delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.0,1 vínculo en
 valdiloche,Valdiloche,Alimentos,Valdivia,1.0,1 vínculo en común: Cervecería Kunstmann,5,False,elregresobeer,vecinos_comunes,todas,9
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,elregresobeer,vecinos_comunes,todas,10
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.625,"5 vínculos en común: Cervecería Viralata, Cerveza Totem, El Growler",3,False,elregresobeer,jaccard,todas,1
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.4286,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,elregresobeer,jaccard,todas,2
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.4286,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,elregresobeer,jaccard,todas,2
 camonttemuco,Camont,Automotriz,Temuco,0.1429,1 vínculo en común: Cerveza Totem,3,False,elregresobeer,jaccard,todas,3
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.125,1 vínculo en común: Cervecería Viralata,6,False,elregresobeer,jaccard,todas,4
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,0.125,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,jaccard,todas,5
@@ -3619,7 +3619,7 @@ valdiloche,Valdiloche,Alimentos,Valdivia,0.1,1 vínculo en común: Cervecería K
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.0909,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,jaccard,todas,9
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,elregresobeer,jaccard,todas,10
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,3.3249,"5 vínculos en común: Cervecería Viralata, Cerveza Totem, El Growler",3,False,elregresobeer,adamic_adar,todas,1
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.5859,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,elregresobeer,adamic_adar,todas,2
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.5859,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,elregresobeer,adamic_adar,todas,2
 valdiloche,Valdiloche,Alimentos,Valdivia,0.7213,1 vínculo en común: Cervecería Kunstmann,5,False,elregresobeer,adamic_adar,todas,3
 camonttemuco,Camont,Automotriz,Temuco,0.5581,1 vínculo en común: Cerveza Totem,3,False,elregresobeer,adamic_adar,todas,4
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.5581,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,adamic_adar,todas,5
@@ -3629,7 +3629,7 @@ cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.5139,1 vínculo en com
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,elregresobeer,adamic_adar,todas,9
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,elregresobeer,adamic_adar,todas,10
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,3.3249,"5 vínculos en común: Cervecería Viralata, Cerveza Totem, El Growler",3,False,elregresobeer,adamic_adar,dentro,1
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.5859,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,elregresobeer,adamic_adar,dentro,2
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.5859,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,elregresobeer,adamic_adar,dentro,2
 camonttemuco,Camont,Automotriz,Temuco,0.5581,1 vínculo en común: Cerveza Totem,3,False,elregresobeer,adamic_adar,dentro,3
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.5581,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,adamic_adar,dentro,4
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,0.5581,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,adamic_adar,dentro,5
@@ -3648,7 +3648,7 @@ humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,elregresobeer,adamic_adar,puente,9
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,elregresobeer,adamic_adar,puente,10
 barbundor,Bar Bundor,Cerveza artesanal,Valdivia,0.0764,"5 vínculos en común: Cervecería Viralata, Cerveza Totem, El Growler",3,False,elregresobeer,pagerank_personalizado,todas,1
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.0249,"3 vínculos en común: Cervecería Viralata, Cerveza Bordelago, Cerveza Trippy",3,False,elregresobeer,pagerank_personalizado,todas,2
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.0249,"3 vínculos en común: Cerveza Bordelago, Cervecería Viralata, Cerveza Trippy",3,False,elregresobeer,pagerank_personalizado,todas,2
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.0245,1 vínculo en común: Cerveza Bordelago,3,False,elregresobeer,pagerank_personalizado,todas,3
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.0238,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,pagerank_personalizado,todas,4
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,0.0143,1 vínculo en común: Cerveza Trippy,3,False,elregresobeer,pagerank_personalizado,todas,5
@@ -4290,7 +4290,7 @@ below_apparel,Below Apparel,Ropa urbana,Santiago,9.0,"9 vínculos en común: Ban
 greenstatechile,Greenstate,Ropa urbana,Concepción,9.0,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,vecinos_comunes,todas,4
 stuffies.cl,Stuffies,Ropa urbana,Santiago,9.0,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,vecinos_comunes,todas,5
 masquesoloestrellas,Más Que Solo Estrellas,Ropa urbana,Concepción,8.0,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,vecinos_comunes,todas,6
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,freshbrand.cl,vecinos_comunes,todas,7
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,freshbrand.cl,vecinos_comunes,todas,7
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,5.0,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,freshbrand.cl,vecinos_comunes,todas,8
 stillworldwide.cl,Still Worldwide,Ropa urbana,Sin ubicación declarada,5.0,"5 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,vecinos_comunes,todas,9
 wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,5.0,"5 vínculos en común: Bang Gang, Atmósfera, Simpl",0,False,freshbrand.cl,vecinos_comunes,todas,10
@@ -4300,7 +4300,7 @@ below_apparel,Below Apparel,Ropa urbana,Santiago,0.4091,"9 vínculos en común: 
 stuffies.cl,Stuffies,Ropa urbana,Santiago,0.4091,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,jaccard,todas,4
 greenstatechile,Greenstate,Ropa urbana,Concepción,0.3462,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,jaccard,todas,5
 masquesoloestrellas,Más Que Solo Estrellas,Ropa urbana,Concepción,0.3077,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,jaccard,todas,6
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.2273,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,freshbrand.cl,jaccard,todas,7
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.2273,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,freshbrand.cl,jaccard,todas,7
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,0.2174,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,freshbrand.cl,jaccard,todas,8
 stillworldwide.cl,Still Worldwide,Ropa urbana,Sin ubicación declarada,0.2174,"5 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,jaccard,todas,9
 wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,0.2,"5 vínculos en común: Bang Gang, Atmósfera, Simpl",0,False,freshbrand.cl,jaccard,todas,10
@@ -4311,7 +4311,7 @@ greenstatechile,Greenstate,Ropa urbana,Concepción,3.0115,"9 vínculos en común
 stuffies.cl,Stuffies,Ropa urbana,Santiago,2.9847,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,todas,5
 masquesoloestrellas,Más Que Solo Estrellas,Ropa urbana,Concepción,2.698,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,todas,6
 wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,1.7172,"5 vínculos en común: Bang Gang, Atmósfera, Simpl",0,False,freshbrand.cl,adamic_adar,todas,7
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,freshbrand.cl,adamic_adar,todas,8
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,freshbrand.cl,adamic_adar,todas,8
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,1.6262,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,freshbrand.cl,adamic_adar,todas,9
 stillworldwide.cl,Still Worldwide,Ropa urbana,Sin ubicación declarada,1.574,"5 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,todas,10
 project009.cl,Project-009,Ropa urbana,Santiago,4.1043,"12 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,dentro,1
@@ -4321,7 +4321,7 @@ greenstatechile,Greenstate,Ropa urbana,Concepción,3.0115,"9 vínculos en común
 stuffies.cl,Stuffies,Ropa urbana,Santiago,2.9847,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,dentro,5
 masquesoloestrellas,Más Que Solo Estrellas,Ropa urbana,Concepción,2.698,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,dentro,6
 wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,1.7172,"5 vínculos en común: Bang Gang, Atmósfera, Simpl",0,False,freshbrand.cl,adamic_adar,dentro,7
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,freshbrand.cl,adamic_adar,dentro,8
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,freshbrand.cl,adamic_adar,dentro,8
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,1.6262,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,freshbrand.cl,adamic_adar,dentro,9
 stillworldwide.cl,Still Worldwide,Ropa urbana,Sin ubicación declarada,1.574,"5 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,adamic_adar,dentro,10
 rawdistrict.cl,Raw District,Ropa urbana,Sin ubicación declarada,0.9125,"2 vínculos en común: Bang Gang, More Kicks",7,False,freshbrand.cl,adamic_adar,puente,1
@@ -4343,7 +4343,7 @@ below_apparel,Below Apparel,Ropa urbana,Santiago,0.0149,"9 vínculos en común: 
 wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,0.0127,"5 vínculos en común: Bang Gang, Atmósfera, Simpl",0,False,freshbrand.cl,pagerank_personalizado,todas,7
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,0.0091,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,freshbrand.cl,pagerank_personalizado,todas,8
 stillworldwide.cl,Still Worldwide,Ropa urbana,Sin ubicación declarada,0.009,"5 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,freshbrand.cl,pagerank_personalizado,todas,9
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0085,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,freshbrand.cl,pagerank_personalizado,todas,10
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0085,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,freshbrand.cl,pagerank_personalizado,todas,10
 creamchic__,Creamchic,Belleza,Sin ubicación declarada,1.0,1 vínculo en común: LUM Natural Care,1,False,glopcosmetics,vecinos_comunes,todas,1
 miacalzaddos,MIA Calzado,Moda femenina,Sin ubicación declarada,1.0,1 vínculo en común: Sisbella,1,False,glopcosmetics,vecinos_comunes,todas,2
 radiant.cl,Radiant,Moda femenina,Santiago,1.0,1 vínculo en común: Sisbella,1,False,glopcosmetics,vecinos_comunes,todas,3
@@ -4411,7 +4411,7 @@ oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,9.0,"9 vínculos en común: Ban
 simpl.cl,Simpl,Ropa urbana,Santiago,9.0,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,vecinos_comunes,todas,5
 stuffies.cl,Stuffies,Ropa urbana,Santiago,8.0,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,vecinos_comunes,todas,6
 immortalcco,Immortal,Ropa urbana,Santiago,7.0,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,vecinos_comunes,todas,7
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,goteofuego,vecinos_comunes,todas,8
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,goteofuego,vecinos_comunes,todas,8
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,5.0,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,goteofuego,vecinos_comunes,todas,9
 below_apparel,Below Apparel,Ropa urbana,Santiago,4.0,"4 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,vecinos_comunes,todas,10
 project009.cl,Project-009,Ropa urbana,Santiago,0.5789,"11 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,jaccard,todas,1
@@ -4419,7 +4419,7 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.5455,"12 vínculos en común: B
 rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,0.5238,"11 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,jaccard,todas,3
 stuffies.cl,Stuffies,Ropa urbana,Santiago,0.4706,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,jaccard,todas,4
 immortalcco,Immortal,Ropa urbana,Santiago,0.4667,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,jaccard,todas,5
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.4,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,goteofuego,jaccard,todas,6
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.4,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,goteofuego,jaccard,todas,6
 oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,0.3913,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,jaccard,todas,7
 simpl.cl,Simpl,Ropa urbana,Santiago,0.375,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,jaccard,todas,8
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,0.2941,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,goteofuego,jaccard,todas,9
@@ -4431,7 +4431,7 @@ oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,3.0113,"9 vínculos en común: 
 simpl.cl,Simpl,Ropa urbana,Santiago,2.9847,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,todas,5
 stuffies.cl,Stuffies,Ropa urbana,Santiago,2.6387,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,todas,6
 immortalcco,Immortal,Ropa urbana,Santiago,2.3189,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,todas,7
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,goteofuego,adamic_adar,todas,8
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,goteofuego,adamic_adar,todas,8
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,1.6495,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,goteofuego,adamic_adar,todas,9
 below_apparel,Below Apparel,Ropa urbana,Santiago,1.2343,"4 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,todas,10
 freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,4.096,"12 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,dentro,1
@@ -4441,7 +4441,7 @@ oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,3.0113,"9 vínculos en común: 
 simpl.cl,Simpl,Ropa urbana,Santiago,2.9847,"9 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,dentro,5
 stuffies.cl,Stuffies,Ropa urbana,Santiago,2.6387,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,dentro,6
 immortalcco,Immortal,Ropa urbana,Santiago,2.3189,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,dentro,7
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,goteofuego,adamic_adar,dentro,8
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,goteofuego,adamic_adar,dentro,8
 saintmusa.cl,Saint Musa,Ropa urbana,Talca,1.6495,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,goteofuego,adamic_adar,dentro,9
 below_apparel,Below Apparel,Ropa urbana,Santiago,1.2343,"4 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,goteofuego,adamic_adar,dentro,10
 under.cl,Under,Ropa urbana,Temuco,0.3789,1 vínculo en común: Más Que Solo Estrellas,9,False,goteofuego,adamic_adar,puente,1
@@ -5276,44 +5276,44 @@ fortunate.store.arica,Fortunate Store,Zapatillas,Arica,,respaldo: pyme con 2 ví
 sneakers.laserena,Sneakers La Serena,Zapatillas,La Serena,,respaldo: pyme con 0 vínculos del mismo rubro,24,True,kicksmarket.cl,pagerank_personalizado,todas,8
 bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 31 vínculos,0,True,kicksmarket.cl,pagerank_personalizado,todas,9
 atmosfera.scl,Atmósfera,Ropa urbana,Santiago,,respaldo: pyme con 28 vínculos,0,True,kicksmarket.cl,pagerank_personalizado,todas,10
-atmosfera.scl,Atmósfera,Ropa urbana,Santiago,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,1
-bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,2
-goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,3
-freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,4
+atmosfera.scl,Atmósfera,Ropa urbana,Santiago,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,1
+bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,2
+goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,6.0,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,3
+freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,4
 kotonaru.cl,Kotonaru,Ropa urbana,Santiago,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,5
 project009.cl,Project-009,Ropa urbana,Santiago,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,6
-rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,7
+rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,7
 sagradaworld,SGDA,Ropa urbana,Santiago,5.0,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,vecinos_comunes,todas,8
 greenstatechile,Greenstate,Ropa urbana,Concepción,4.0,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,9
 humanmob,Human Mob,Ropa urbana,Santiago,4.0,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,vecinos_comunes,todas,10
-goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,0.4,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,jaccard,todas,1
+goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,0.4,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,1
 kotonaru.cl,Kotonaru,Ropa urbana,Santiago,0.2941,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,2
 stuffies.cl,Stuffies,Ropa urbana,Santiago,0.2857,"4 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,3
 project009.cl,Project-009,Ropa urbana,Santiago,0.2778,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,4
 immortalcco,Immortal,Ropa urbana,Santiago,0.25,"3 vínculos en común: Nube Brand, Rêves Studios, Addictve",0,False,kloud.cl,jaccard,todas,5
-rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,0.25,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,jaccard,todas,6
+rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,0.25,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,6
 sagradaworld,SGDA,Ropa urbana,Santiago,0.2381,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,7
-freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.2273,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,jaccard,todas,8
+freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.2273,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,jaccard,todas,8
 greenstatechile,Greenstate,Ropa urbana,Concepción,0.2222,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,jaccard,todas,9
 massivemarket.cl,Massive Market,Zapatillas,Sin ubicación declarada,0.2222,"2 vínculos en común: Eros Tienda, MainStar",0,False,kloud.cl,jaccard,todas,10
-atmosfera.scl,Atmósfera,Ropa urbana,Santiago,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,todas,1
-bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,todas,2
-goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,todas,3
+atmosfera.scl,Atmósfera,Ropa urbana,Santiago,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,1
+bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,2
+goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,3
 kotonaru.cl,Kotonaru,Ropa urbana,Santiago,1.726,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,4
 project009.cl,Project-009,Ropa urbana,Santiago,1.726,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,5
 sagradaworld,SGDA,Ropa urbana,Santiago,1.726,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,6
-rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,1.7027,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,todas,7
-freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,todas,8
+rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,1.7027,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,7
+freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,8
 greenstatechile,Greenstate,Ropa urbana,Concepción,1.3568,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,todas,9
 stuffies.cl,Stuffies,Ropa urbana,Santiago,1.3471,"4 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,todas,10
-atmosfera.scl,Atmósfera,Ropa urbana,Santiago,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,dentro,1
-bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,dentro,2
-goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,dentro,3
+atmosfera.scl,Atmósfera,Ropa urbana,Santiago,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,1
+bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,2
+goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,2.072,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,3
 kotonaru.cl,Kotonaru,Ropa urbana,Santiago,1.726,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,4
 project009.cl,Project-009,Ropa urbana,Santiago,1.726,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,5
 sagradaworld,SGDA,Ropa urbana,Santiago,1.726,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,6
-rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,1.7027,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,dentro,7
-freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,dentro,8
+rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,1.7027,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,7
+freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,1.6931,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,8
 greenstatechile,Greenstate,Ropa urbana,Concepción,1.3568,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,adamic_adar,dentro,9
 stuffies.cl,Stuffies,Ropa urbana,Santiago,1.3471,"4 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,adamic_adar,dentro,10
 under.cl,Under,Ropa urbana,Temuco,0.3789,1 vínculo en común: Más Que Solo Estrellas,9,False,kloud.cl,adamic_adar,puente,1
@@ -5326,15 +5326,15 @@ high_end_style._,High End Style,Ropa urbana,Arica,,respaldo: pyme con 2 vínculo
 elevenmarket.cl,Eleven Market,Ropa urbana,Santiago,,respaldo: pyme con 1 vínculo del mismo rubro,2,True,kloud.cl,adamic_adar,puente,8
 arica.style,Arica Style,Ropa urbana,Arica,,respaldo: pyme con 0 vínculos del mismo rubro,12,True,kloud.cl,adamic_adar,puente,9
 emk.cl,EMK Streetwear,Ropa urbana,Santiago,,respaldo: pyme con 0 vínculos del mismo rubro,14,True,kloud.cl,adamic_adar,puente,10
-bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,0.0414,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,pagerank_personalizado,todas,1
-atmosfera.scl,Atmósfera,Ropa urbana,Santiago,0.0399,"6 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,pagerank_personalizado,todas,2
+bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,0.0414,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,1
+atmosfera.scl,Atmósfera,Ropa urbana,Santiago,0.0399,"6 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,2
 sagradaworld,SGDA,Ropa urbana,Santiago,0.0261,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,3
 project009.cl,Project-009,Ropa urbana,Santiago,0.0257,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,4
 kotonaru.cl,Kotonaru,Ropa urbana,Santiago,0.0245,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,5
 simpl.cl,Simpl,Ropa urbana,Santiago,0.0241,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,pagerank_personalizado,todas,6
-freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.0234,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,pagerank_personalizado,todas,7
+freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.0234,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,7
 humanmob,Human Mob,Ropa urbana,Santiago,0.0233,"4 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,pagerank_personalizado,todas,8
-rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,0.0232,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,kloud.cl,pagerank_personalizado,todas,9
+rapt.cl,Rapt,Ropa urbana,Sin ubicación declarada,0.0232,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,kloud.cl,pagerank_personalizado,todas,9
 artmobcl,Artmob,Ropa urbana,Santiago,0.0204,"3 vínculos en común: Nube Brand, Rêves Studios, Addictve",0,False,kloud.cl,pagerank_personalizado,todas,10
 simpl.cl,Simpl,Ropa urbana,Santiago,4.0,"4 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,klumb.cl,vecinos_comunes,todas,1
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,3.0,"3 vínculos en común: Eros Tienda, Old Tree Jeans, Greenstate",0,False,klumb.cl,vecinos_comunes,todas,2
@@ -5515,10 +5515,10 @@ malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,0.0157,"4 ví
 greenstatechile,Greenstate,Ropa urbana,Concepción,0.0146,"6 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,kotonaru.cl,pagerank_personalizado,todas,8
 below_apparel,Below Apparel,Ropa urbana,Santiago,0.0133,"6 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,kotonaru.cl,pagerank_personalizado,todas,9
 treinoficial,Treino,Ropa urbana,Santiago,0.0115,"6 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,kotonaru.cl,pagerank_personalizado,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,2
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,2
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,2.0,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,3
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,2.0,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,kunstmannchile,vecinos_comunes,todas,4
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,2.0,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,kunstmannchile,vecinos_comunes,todas,4
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,2.0,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,5
 el_growler,El Growler,Cerveza artesanal,Valdivia,2.0,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,vecinos_comunes,todas,6
 cafeblancoancud,Café Blanco Ancud,Cafetería y pastelería,Ancud,1.0,1 vínculo en común: Valdiloche,5,False,kunstmannchile,vecinos_comunes,todas,7
@@ -5526,31 +5526,31 @@ cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.0,1 vínculo en 
 dhelicias_pv,D'Helicias,Cafetería y pastelería,Puerto Varas,1.0,1 vínculo en común: Valdiloche,5,False,kunstmannchile,vecinos_comunes,todas,9
 oriunda_,Oriunda Bakery,Alimentos,Puerto Varas,1.0,1 vínculo en común: Valdiloche,5,False,kunstmannchile,vecinos_comunes,todas,10
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.5,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,jaccard,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.4286,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,jaccard,todas,2
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.4286,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,jaccard,todas,2
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.4,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,jaccard,todas,3
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.375,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,jaccard,todas,4
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.375,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,jaccard,todas,4
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.2857,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,jaccard,todas,5
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.25,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,kunstmannchile,jaccard,todas,6
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.25,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,kunstmannchile,jaccard,todas,6
 cafeblancoancud,Café Blanco Ancud,Cafetería y pastelería,Ancud,0.1667,1 vínculo en común: Valdiloche,5,False,kunstmannchile,jaccard,todas,7
 cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.1667,1 vínculo en común: Cerveza Bordelago,3,False,kunstmannchile,jaccard,todas,8
 dhelicias_pv,D'Helicias,Cafetería y pastelería,Puerto Varas,0.1667,1 vínculo en común: Valdiloche,5,False,kunstmannchile,jaccard,todas,9
 oriunda_,Oriunda Bakery,Alimentos,Puerto Varas,0.1429,1 vínculo en común: Valdiloche,5,False,kunstmannchile,jaccard,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,2
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,2
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.072,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.072,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,4
 el_growler,El Growler,Cerveza artesanal,Valdivia,1.072,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,todas,5
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,kunstmannchile,adamic_adar,todas,6
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,kunstmannchile,adamic_adar,todas,6
 cafeblancoancud,Café Blanco Ancud,Cafetería y pastelería,Ancud,0.7213,1 vínculo en común: Valdiloche,5,False,kunstmannchile,adamic_adar,todas,7
 dhelicias_pv,D'Helicias,Cafetería y pastelería,Puerto Varas,0.7213,1 vínculo en común: Valdiloche,5,False,kunstmannchile,adamic_adar,todas,8
 oriunda_,Oriunda Bakery,Alimentos,Puerto Varas,0.7213,1 vínculo en común: Valdiloche,5,False,kunstmannchile,adamic_adar,todas,9
 cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,kunstmannchile,adamic_adar,todas,10
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,1
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,2
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,1
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,2
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.072,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.072,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,4
 el_growler,El Growler,Cerveza artesanal,Valdivia,1.072,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,adamic_adar,dentro,5
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,kunstmannchile,adamic_adar,dentro,6
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,kunstmannchile,adamic_adar,dentro,6
 cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.5139,1 vínculo en común: Cerveza Bordelago,3,False,kunstmannchile,adamic_adar,dentro,7
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos del mismo rubro,3,True,kunstmannchile,adamic_adar,dentro,8
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 vínculos del mismo rubro,3,True,kunstmannchile,adamic_adar,dentro,9
@@ -5565,11 +5565,11 @@ nubebrand,Nube Brand,Ropa urbana,Santiago,,respaldo: pyme con 27 vínculos,0,Tru
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 21 vínculos,0,True,kunstmannchile,adamic_adar,puente,8
 freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,,respaldo: pyme con 20 vínculos,0,True,kunstmannchile,adamic_adar,puente,9
 humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,kunstmannchile,adamic_adar,puente,10
-totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.068,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,1
-cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.061,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,2
+totemcerveza,Cerveza Totem,Cerveza artesanal,Valdivia,0.068,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,1
+cervezaviralata,Cervecería Viralata,Cerveza artesanal,Valdivia,0.061,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,2
 el_growler,El Growler,Cerveza artesanal,Valdivia,0.0401,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.0316,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,4
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.0306,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,kunstmannchile,pagerank_personalizado,todas,5
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.0306,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,kunstmannchile,pagerank_personalizado,todas,5
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.0259,"2 vínculos en común: El Regreso Beer, Bar Bundor",3,False,kunstmannchile,pagerank_personalizado,todas,6
 cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.0211,1 vínculo en común: Cerveza Bordelago,3,False,kunstmannchile,pagerank_personalizado,todas,7
 campoymar_chiloe,Campo & Mar,Cafetería y pastelería,Ancud,0.0196,cercana en la red (paseo aleatorio),5,False,kunstmannchile,pagerank_personalizado,todas,8
@@ -5802,9 +5802,9 @@ bellas_boutique_antofa,Bellas Boutique,Moda femenina,Antofagasta,,respaldo: pyme
 bellarose.cl_,Bella Rosé,Moda femenina,Antofagasta,,respaldo: pyme con 1 vínculo del mismo rubro,7,True,liva.studio.cl,pagerank_personalizado,todas,10
 nicho_store_chile,Nicho Store,Perfumes,Santiago,5.0,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,1
 scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,5.0,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,2
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,5
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,2.0,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,losperfumeros_cl,vecinos_comunes,todas,6
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,2.0,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,7
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,8
@@ -5812,19 +5812,19 @@ decantstalca_cl,Decants Talca,Perfumes,Talca,2.0,"2 vínculos en común: Ámbar 
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,vecinos_comunes,todas,10
 nicho_store_chile,Nicho Store,Perfumes,Santiago,0.7143,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,1
 scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.625,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,losperfumeros_cl,jaccard,todas,2
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.5,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.4444,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.5,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,3
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.4444,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,4
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.2857,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,5
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.2857,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,6
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.2857,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.25,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,losperfumeros_cl,jaccard,todas,7
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.25,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,8
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,0.2222,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,jaccard,todas,9
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.2222,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,losperfumeros_cl,jaccard,todas,10
 scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,2.2771,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,1
 nicho_store_chile,Nicho Store,Perfumes,Santiago,2.1861,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,2
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,5
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0003,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,losperfumeros_cl,adamic_adar,todas,6
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.8598,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,losperfumeros_cl,adamic_adar,todas,7
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.8598,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,losperfumeros_cl,adamic_adar,todas,8
@@ -5832,9 +5832,9 @@ apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.7688,"2 vínculos en c
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,todas,10
 scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,2.2771,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,1
 nicho_store_chile,Nicho Store,Perfumes,Santiago,2.1861,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,2
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,5
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,adamic_adar,dentro,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0003,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,losperfumeros_cl,adamic_adar,dentro,6
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.8598,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,losperfumeros_cl,adamic_adar,dentro,7
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.8598,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,losperfumeros_cl,adamic_adar,dentro,8
@@ -5850,12 +5850,12 @@ lujo_esencial_cl,Lujo Esencial,Perfumes,Sin ubicación declarada,,respaldo: pyme
 atmosfera.scl,Atmósfera,Ropa urbana,Santiago,,respaldo: pyme con 28 vínculos,0,True,losperfumeros_cl,adamic_adar,puente,8
 nubebrand,Nube Brand,Ropa urbana,Santiago,,respaldo: pyme con 27 vínculos,0,True,losperfumeros_cl,adamic_adar,puente,9
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 21 vínculos,0,True,losperfumeros_cl,adamic_adar,puente,10
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.033,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,1
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.033,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,1
 scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0297,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,2
 nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0264,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0257,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,4
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0257,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,4
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.0224,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,5
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0184,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,6
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0184,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,losperfumeros_cl,pagerank_personalizado,todas,6
 perfuma.cl,Perfuma,Perfumes,Santiago,0.0166,1 vínculo en común: Elite Perfumes,2,False,losperfumeros_cl,pagerank_personalizado,todas,7
 bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,0.0139,1 vínculo en común: Raw District,0,False,losperfumeros_cl,pagerank_personalizado,todas,8
 tioelixir,Tío Elixir,Perfumes,Sin ubicación declarada,0.0137,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,losperfumeros_cl,pagerank_personalizado,todas,9
@@ -7231,40 +7231,40 @@ atmosfera.scl,Atmósfera,Ropa urbana,Santiago,,respaldo: pyme con 28 vínculos,0
 nubebrand,Nube Brand,Ropa urbana,Santiago,,respaldo: pyme con 27 vínculos,0,True,newencosmetica,pagerank_personalizado,todas,9
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 21 vínculos,0,True,newencosmetica,pagerank_personalizado,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,5.0,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,1
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,2
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,3
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,4
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,5
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,2
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,3
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,4
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,2.0,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,nicho_store_chile,vecinos_comunes,todas,6
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,2.0,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,7
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,8
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,9
 magnate.cl,Magnate,Joyería,Santiago,2.0,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,vecinos_comunes,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.7143,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,1
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.6667,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,2
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.5714,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,3
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.5714,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,jaccard,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.6667,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,2
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.5714,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,3
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.5714,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,nicho_store_chile,jaccard,todas,4
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.4,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.3333,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,nicho_store_chile,jaccard,todas,6
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.3333,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,7
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.3333,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,8
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.3333,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,8
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,0.2857,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,9
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.25,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,jaccard,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,2.1861,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.7962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,adamic_adar,todas,2
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.7962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,nicho_store_chile,adamic_adar,todas,2
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0003,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,nicho_store_chile,adamic_adar,todas,6
 magnate.cl,Magnate,Joyería,Santiago,0.796,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,adamic_adar,todas,7
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.7688,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,8
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,9
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,2.1861,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.7962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,2
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.7962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,2
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0003,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,nicho_store_chile,adamic_adar,dentro,6
 magnate.cl,Magnate,Joyería,Santiago,0.796,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,7
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.7688,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,adamic_adar,dentro,8
@@ -7280,13 +7280,13 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,,respaldo: pyme con 20 vínculos,
 humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,nicho_store_chile,adamic_adar,puente,8
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,nicho_store_chile,adamic_adar,puente,9
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,nicho_store_chile,adamic_adar,puente,10
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.0382,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,1
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.0382,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,1
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.0352,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,2
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0329,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0305,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,4
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0329,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,3
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0305,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,4
 magnate.cl,Magnate,Joyería,Santiago,0.0281,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,5
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.0264,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,6
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.022,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,7
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.022,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,7
 perfuma.cl,Perfuma,Perfumes,Santiago,0.02,1 vínculo en común: Elite Perfumes,2,False,nicho_store_chile,pagerank_personalizado,todas,8
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.0152,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,nicho_store_chile,pagerank_personalizado,todas,9
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,0.0151,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,nicho_store_chile,pagerank_personalizado,todas,10
@@ -7824,20 +7824,20 @@ nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0227,"2 vínculos en común: E
 scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0222,1 vínculo en común: Elite Perfumes,2,False,perfumesagustinrancagua.cl,pagerank_personalizado,todas,8
 magnate.cl,Magnate,Joyería,Santiago,0.0206,cercana en la red (paseo aleatorio),2,False,perfumesagustinrancagua.cl,pagerank_personalizado,todas,9
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.0183,"2 vínculos en común: Elite Perfumes, Perfuma",2,False,perfumesagustinrancagua.cl,pagerank_personalizado,todas,10
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,1
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,1
 magnate.cl,Magnate,Joyería,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Decants Talca",2,False,perfumoon.cl,vecinos_comunes,todas,2
-nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,3
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,4
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,5
+nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,3
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,4
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,5
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,vecinos_comunes,todas,6
 perfuma.cl,Perfuma,Perfumes,Santiago,2.0,"2 vínculos en común: Elite Perfumes, Perfumes Agustín",2,False,perfumoon.cl,vecinos_comunes,todas,7
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,1.0,1 vínculo en común: Decants Talca,0,False,perfumoon.cl,vecinos_comunes,todas,8
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0,1 vínculo en común: Elite Perfumes,2,False,perfumoon.cl,vecinos_comunes,todas,9
 below_apparel,Below Apparel,Ropa urbana,Santiago,1.0,1 vínculo en común: Ámbar Gris Decants,0,False,perfumoon.cl,vecinos_comunes,todas,10
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.3333,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,1
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.3333,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,2
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.3077,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,perfumoon.cl,jaccard,todas,3
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.2857,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,4
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.3333,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,1
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.3333,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,2
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.3077,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,perfumoon.cl,jaccard,todas,3
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.2857,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,4
 magnate.cl,Magnate,Joyería,Santiago,0.2667,"4 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Decants Talca",2,False,perfumoon.cl,jaccard,todas,5
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.1818,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,jaccard,todas,6
 perfuma.cl,Perfuma,Perfumes,Santiago,0.1538,"2 vínculos en común: Elite Perfumes, Perfumes Agustín",2,False,perfumoon.cl,jaccard,todas,7
@@ -7845,20 +7845,20 @@ elevenmarket.cl,Eleven Market,Ropa urbana,Santiago,0.0909,1 vínculo en común: 
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.0769,1 vínculo en común: Elite Perfumes,2,False,perfumoon.cl,jaccard,todas,9
 under.cl,Under,Ropa urbana,Temuco,0.0714,1 vínculo en común: Lujo Esencial,9,False,perfumoon.cl,jaccard,todas,10
 magnate.cl,Magnate,Joyería,Santiago,2.1386,"4 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Decants Talca",2,False,perfumoon.cl,adamic_adar,todas,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,perfumoon.cl,adamic_adar,todas,2
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,3
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,perfumoon.cl,adamic_adar,todas,2
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,3
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,5
 under.cl,Under,Ropa urbana,Temuco,1.4427,1 vínculo en común: Lujo Esencial,9,False,perfumoon.cl,adamic_adar,todas,6
 perfuma.cl,Perfuma,Perfumes,Santiago,1.1003,"2 vínculos en común: Elite Perfumes, Perfumes Agustín",2,False,perfumoon.cl,adamic_adar,todas,7
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,todas,8
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,0.6213,1 vínculo en común: Decants Talca,0,False,perfumoon.cl,adamic_adar,todas,9
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.417,1 vínculo en común: Santiago Perfumes,2,False,perfumoon.cl,adamic_adar,todas,10
 magnate.cl,Magnate,Joyería,Santiago,2.1386,"4 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Decants Talca",2,False,perfumoon.cl,adamic_adar,dentro,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,2
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,3
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,4
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,5
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,2
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,3
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,4
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,5
 perfuma.cl,Perfuma,Perfumes,Santiago,1.1003,"2 vínculos en común: Elite Perfumes, Perfumes Agustín",2,False,perfumoon.cl,adamic_adar,dentro,6
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,adamic_adar,dentro,7
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.417,1 vínculo en común: Santiago Perfumes,2,False,perfumoon.cl,adamic_adar,dentro,8
@@ -7875,11 +7875,11 @@ humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,perfumoon.cl,adamic_adar,puente,9
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,perfumoon.cl,adamic_adar,puente,10
 magnate.cl,Magnate,Joyería,Santiago,0.0275,"4 vínculos en común: Ámbar Gris Decants, Santiago Perfumes, Decants Talca",2,False,perfumoon.cl,pagerank_personalizado,todas,1
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0247,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,2
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.024,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,3
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0208,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,4
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0247,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,2
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.024,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,3
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0208,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,4
 perfuma.cl,Perfuma,Perfumes,Santiago,0.0188,"2 vínculos en común: Elite Perfumes, Perfumes Agustín",2,False,perfumoon.cl,pagerank_personalizado,todas,5
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0181,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,6
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0181,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,perfumoon.cl,pagerank_personalizado,todas,6
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.0146,1 vínculo en común: Santiago Perfumes,2,False,perfumoon.cl,pagerank_personalizado,todas,7
 under.cl,Under,Ropa urbana,Temuco,0.0126,1 vínculo en común: Lujo Esencial,9,False,perfumoon.cl,pagerank_personalizado,todas,8
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.0094,1 vínculo en común: Elite Perfumes,2,False,perfumoon.cl,pagerank_personalizado,todas,9
@@ -8241,7 +8241,7 @@ wstreetco.cl,W Street Co,Ropa urbana,Sin ubicación declarada,0.0135,"6 vínculo
 treinoficial,Treino,Ropa urbana,Santiago,0.0118,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,rapt.cl,pagerank_personalizado,todas,7
 immortalcco,Immortal,Ropa urbana,Santiago,0.01,"7 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,rapt.cl,pagerank_personalizado,todas,8
 stillworldwide.cl,Still Worldwide,Ropa urbana,Sin ubicación declarada,0.0099,"6 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,rapt.cl,pagerank_personalizado,todas,9
-kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0084,"5 vínculos en común: Nube Brand, Aise Clothing, Eros Tienda",0,False,rapt.cl,pagerank_personalizado,todas,10
+kloud.cl,Kloud,Ropa urbana,Sin ubicación declarada,0.0084,"5 vínculos en común: Nube Brand, Aise Clothing, Rêves Studios",0,False,rapt.cl,pagerank_personalizado,todas,10
 exotikcl,Exotik,Ropa urbana,Sin ubicación declarada,2.0,"2 vínculos en común: Bang Gang, More Kicks",0,False,rawdistrict.cl,vecinos_comunes,todas,1
 freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,2.0,"2 vínculos en común: Bang Gang, More Kicks",0,False,rawdistrict.cl,vecinos_comunes,todas,2
 addictve.cl,Addictve,Ropa urbana,Santiago,1.0,1 vínculo en común: Bang Gang,0,False,rawdistrict.cl,vecinos_comunes,todas,3
@@ -8576,42 +8576,42 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,0.0222,"5 vínculos en común: Ba
 addictve.cl,Addictve,Ropa urbana,Santiago,0.0216,"4 vínculos en común: Bang Gang, Nube Brand, Rêves Studios",0,False,saintmusa.cl,pagerank_personalizado,todas,8
 oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,0.0194,"4 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,saintmusa.cl,pagerank_personalizado,todas,9
 eros.tienda_,Eros Tienda,Ropa urbana,Sin ubicación declarada,0.0185,"5 vínculos en común: Bang Gang, Nube Brand, Human Mob",0,False,saintmusa.cl,pagerank_personalizado,todas,10
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,1
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,2
-nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,4
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,1
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,2
+nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,4
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,3.0,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfuma",2,False,sairam.cl,vecinos_comunes,todas,5
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,vecinos_comunes,todas,6
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,3.0,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,sairam.cl,vecinos_comunes,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,2.0,"2 vínculos en común: Elite Perfumes, Perfuma",2,False,sairam.cl,vecinos_comunes,todas,7
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,2.0,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,8
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,9
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,2.0,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,vecinos_comunes,todas,10
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.6667,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,1
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.5714,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,2
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.5,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,3
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.6667,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,1
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.5714,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,2
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.5,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,3
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,0.5,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfuma",2,False,sairam.cl,jaccard,todas,4
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.4,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,5
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.375,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,jaccard,todas,6
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.375,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,sairam.cl,jaccard,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.3333,"2 vínculos en común: Elite Perfumes, Perfuma",2,False,sairam.cl,jaccard,todas,7
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.3333,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,8
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.3333,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,9
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.3333,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,9
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.25,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,jaccard,todas,10
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,1
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,2
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,4
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,1
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,2
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,4
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,1.4901,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfuma",2,False,sairam.cl,adamic_adar,todas,5
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,adamic_adar,todas,6
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,sairam.cl,adamic_adar,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.1003,"2 vínculos en común: Elite Perfumes, Perfuma",2,False,sairam.cl,adamic_adar,todas,7
 magnate.cl,Magnate,Joyería,Santiago,0.796,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,adamic_adar,todas,8
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.7688,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,9
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.7688,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,todas,10
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,1
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,2
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,3
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,4
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,1
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,2
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.5648,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,4
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,1.4901,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfuma",2,False,sairam.cl,adamic_adar,dentro,5
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,adamic_adar,dentro,6
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,sairam.cl,adamic_adar,dentro,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.1003,"2 vínculos en común: Elite Perfumes, Perfuma",2,False,sairam.cl,adamic_adar,dentro,7
 magnate.cl,Magnate,Joyería,Santiago,0.796,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,adamic_adar,dentro,8
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.7688,"2 vínculos en común: Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,adamic_adar,dentro,9
@@ -8626,12 +8626,12 @@ freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,,respaldo: pyme con 20 vínculos,
 humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,sairam.cl,adamic_adar,puente,8
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,sairam.cl,adamic_adar,puente,9
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,sairam.cl,adamic_adar,puente,10
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.0397,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,1
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0297,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,2
-losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.0295,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,3
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.0397,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,1
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0297,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,2
+losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.0295,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,3
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.0286,"2 vínculos en común: Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,4
-scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0268,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,5
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0264,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,6
+scentagentcl,ScentAgent,Perfumes,Sin ubicación declarada,0.0268,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,5
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0264,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Deluxe Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,6
 magnate.cl,Magnate,Joyería,Santiago,0.0256,"2 vínculos en común: Ámbar Gris Decants, Santiago Perfumes",2,False,sairam.cl,pagerank_personalizado,todas,7
 perfumesagustinrancagua.cl,Perfumes Agustín,Perfumes,Rancagua,0.0213,"3 vínculos en común: Elite Perfumes, Deluxe Perfumes, Perfuma",2,False,sairam.cl,pagerank_personalizado,todas,8
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.0194,1 vínculo en común: Santiago Perfumes,2,False,sairam.cl,pagerank_personalizado,todas,9
@@ -8746,41 +8746,41 @@ emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.0078,"2 vínculos en 
 oceansilvercl,Ocean Silver,Joyería,San Felipe,0.0077,1 vínculo en común: Magnate,1,False,santiagoperfumes.cl,pagerank_personalizado,todas,9
 rawdistrict.cl,Raw District,Ropa urbana,Sin ubicación declarada,0.0058,1 vínculo en común: Los Perfumeros,7,False,santiagoperfumes.cl,pagerank_personalizado,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,5.0,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,1
-nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,2
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,3.0,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,4
-deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,3.0,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,5
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,3.0,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,6
+nicho_store_chile,Nicho Store,Perfumes,Santiago,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,2
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,4.0,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,3
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,3.0,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,4
+deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,3.0,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,5
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,3.0,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,vecinos_comunes,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,2.0,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,scentagentcl,vecinos_comunes,todas,7
 decantstalca_cl,Decants Talca,Perfumes,Talca,2.0,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,scentagentcl,vecinos_comunes,todas,8
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,1.0,1 vínculo en común: Ámbar Gris Decants,2,False,scentagentcl,vecinos_comunes,todas,9
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,1.0,1 vínculo en común: Elite Perfumes,2,False,scentagentcl,vecinos_comunes,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.625,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,1
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.5714,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,2
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.375,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.3333,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,4
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.3077,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,5
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.5714,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,2
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.375,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,3
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.3333,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,4
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.3077,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,5
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.2857,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,scentagentcl,jaccard,todas,6
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.2222,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,scentagentcl,jaccard,todas,7
-deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,0.1875,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,8
+deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,0.1875,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,jaccard,todas,8
 emiratesparfums.chile,Emirates Parfums,Perfumes,Rancagua,0.1429,1 vínculo en común: Elite Perfumes,2,False,scentagentcl,jaccard,todas,9
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.125,1 vínculo en común: Ámbar Gris Decants,2,False,scentagentcl,jaccard,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,2.2771,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,1
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,2
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.7962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,4
-deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,5
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,6
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,2
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.7962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,3
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,4
+deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,5
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,todas,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0003,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,scentagentcl,adamic_adar,todas,7
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.8598,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,scentagentcl,adamic_adar,todas,8
 oceansilvercl,Ocean Silver,Joyería,San Felipe,0.4809,1 vínculo en común: Magnate,1,False,scentagentcl,adamic_adar,todas,9
 tauler.cl,Tauler,Joyería,Sin ubicación declarada,0.4809,1 vínculo en común: Magnate,1,False,scentagentcl,adamic_adar,todas,10
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,2.2771,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,1
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,2
-nicho_store_chile,Nicho Store,Perfumes,Santiago,1.7962,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,3
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,4
-deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,5
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.1749,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,6
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,1.8962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,2
+nicho_store_chile,Nicho Store,Perfumes,Santiago,1.7962,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,3
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,4
+deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,5
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,1.1749,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,adamic_adar,dentro,6
 alarab.cl,Al Arab Chile,Perfumes,Santiago,1.0003,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,scentagentcl,adamic_adar,dentro,7
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.8598,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,scentagentcl,adamic_adar,dentro,8
 apocaluz.decants,Apocaluz Decants,Perfumes,Punta Arenas,0.3789,1 vínculo en común: Ámbar Gris Decants,2,False,scentagentcl,adamic_adar,dentro,9
@@ -8795,13 +8795,13 @@ nubebrand,Nube Brand,Ropa urbana,Santiago,,respaldo: pyme con 27 vínculos,0,Tru
 aiseclothing_,Aise Clothing,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 21 vínculos,0,True,scentagentcl,adamic_adar,puente,8
 freshbrand.cl,Fresh Brand,Ropa urbana,Santiago,,respaldo: pyme con 20 vínculos,0,True,scentagentcl,adamic_adar,puente,9
 humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,scentagentcl,adamic_adar,puente,10
-deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,0.0547,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,1
-perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.0388,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,2
+deluxeperfumes.cl,Deluxe Perfumes,Perfumes,Viña del Mar,0.0547,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,1
+perfumoon.cl,Perfumoon,Perfumes,Sin ubicación declarada,0.0388,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,2
 losperfumeros_cl,Los Perfumeros,Perfumes,Chillán,0.0339,"5 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,3
-nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0282,"4 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,4
-cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0272,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,5
+nicho_store_chile,Nicho Store,Perfumes,Santiago,0.0282,"4 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,4
+cruzyvalencia,Cruz y Valencia,Perfumes,Santiago,0.0272,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,5
 basthi_fragrance.cl,Basthi Fragrance,Perfumes,Sin ubicación declarada,0.0223,1 vínculo en común: Elite Perfumes,2,False,scentagentcl,pagerank_personalizado,todas,6
-sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0192,"3 vínculos en común: Elite Perfumes, Ámbar Gris Decants, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,7
+sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0192,"3 vínculos en común: Ámbar Gris Decants, Elite Perfumes, Santiago Perfumes",2,False,scentagentcl,pagerank_personalizado,todas,7
 perfuma.cl,Perfuma,Perfumes,Santiago,0.0175,1 vínculo en común: Elite Perfumes,2,False,scentagentcl,pagerank_personalizado,todas,8
 decantstalca_cl,Decants Talca,Perfumes,Talca,0.0149,"2 vínculos en común: Ámbar Gris Decants, Magnate",2,False,scentagentcl,pagerank_personalizado,todas,9
 alarab.cl,Al Arab Chile,Perfumes,Santiago,0.0135,"2 vínculos en común: Elite Perfumes, Queulat Essences",2,False,scentagentcl,pagerank_personalizado,todas,10
@@ -9492,7 +9492,7 @@ oldtreejeans,Old Tree Jeans,Ropa urbana,Santiago,0.0191,"7 vínculos en común: 
 eros.tienda_,Eros Tienda,Ropa urbana,Sin ubicación declarada,0.0179,"6 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,stuffies.cl,pagerank_personalizado,todas,6
 goteofuego,GoteoFuego,Ropa urbana,Sin ubicación declarada,0.0179,"8 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,stuffies.cl,pagerank_personalizado,todas,7
 masquesoloestrellas,Más Que Solo Estrellas,Ropa urbana,Concepción,0.0165,"6 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,stuffies.cl,pagerank_personalizado,todas,8
-malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,0.0146,"3 vínculos en común: Atmósfera, Project-009, Artmob",0,False,stuffies.cl,pagerank_personalizado,todas,9
+malibu_skateshop,Malibu Store,Ropa urbana,Sin ubicación declarada,0.0146,"3 vínculos en común: Atmósfera, Artmob, Project-009",0,False,stuffies.cl,pagerank_personalizado,todas,9
 greenstatechile,Greenstate,Ropa urbana,Concepción,0.0143,"5 vínculos en común: Bang Gang, Atmósfera, Nube Brand",0,False,stuffies.cl,pagerank_personalizado,todas,10
 bvnggvng.cl,Bang Gang,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 31 vínculos del mismo rubro,0,True,styxx.cl,vecinos_comunes,todas,1
 atmosfera.scl,Atmósfera,Ropa urbana,Santiago,,respaldo: pyme con 28 vínculos del mismo rubro,0,True,styxx.cl,vecinos_comunes,todas,2
@@ -9966,9 +9966,9 @@ decantstalca_cl,Decants Talca,Perfumes,Talca,0.0195,"3 vínculos en común: Ámb
 queulatessencestore,Queulat Essences,Perfumes,Sin ubicación declarada,0.019,1 vínculo en común: ScentAgent,2,False,tioelixir,pagerank_personalizado,todas,9
 sairam.cl,Sairam Perfumes,Perfumes,Santiago,0.0162,1 vínculo en común: Ámbar Gris Decants,2,False,tioelixir,pagerank_personalizado,todas,10
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,totemcerveza,vecinos_comunes,todas,1
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,vecinos_comunes,todas,2
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,2.0,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,totemcerveza,vecinos_comunes,todas,3
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,2.0,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,totemcerveza,vecinos_comunes,todas,4
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,3.0,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,totemcerveza,vecinos_comunes,todas,2
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,2.0,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,totemcerveza,vecinos_comunes,todas,3
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,2.0,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,totemcerveza,vecinos_comunes,todas,4
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,2.0,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,vecinos_comunes,todas,5
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,1.0,1 vínculo en común: Cervecería Viralata,6,False,totemcerveza,vecinos_comunes,todas,6
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos del mismo rubro,3,True,totemcerveza,vecinos_comunes,todas,7
@@ -9976,30 +9976,30 @@ cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 v
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,totemcerveza,vecinos_comunes,todas,9
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,,respaldo: pyme con 2 vínculos del mismo rubro,3,True,totemcerveza,vecinos_comunes,todas,10
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.5,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,totemcerveza,jaccard,todas,1
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.4286,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,jaccard,todas,2
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.4286,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,totemcerveza,jaccard,todas,2
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.3333,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,jaccard,todas,3
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.2857,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,totemcerveza,jaccard,todas,4
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.2,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,totemcerveza,jaccard,todas,5
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.2857,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,totemcerveza,jaccard,todas,4
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.2,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,totemcerveza,jaccard,todas,5
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.1429,1 vínculo en común: Cervecería Viralata,6,False,totemcerveza,jaccard,todas,6
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos del mismo rubro,3,True,totemcerveza,jaccard,todas,7
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 vínculos del mismo rubro,3,True,totemcerveza,jaccard,todas,8
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,totemcerveza,jaccard,todas,9
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,,respaldo: pyme con 2 vínculos del mismo rubro,3,True,totemcerveza,jaccard,todas,10
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.6933,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,totemcerveza,adamic_adar,todas,1
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,adamic_adar,todas,2
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,totemcerveza,adamic_adar,todas,2
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.072,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,adamic_adar,todas,3
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.0278,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,totemcerveza,adamic_adar,todas,4
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,totemcerveza,adamic_adar,todas,5
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.0278,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,totemcerveza,adamic_adar,todas,4
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,totemcerveza,adamic_adar,todas,5
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.5139,1 vínculo en común: Cervecería Viralata,6,False,totemcerveza,adamic_adar,todas,6
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,todas,7
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,todas,8
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,todas,9
 cervezaluthier,Cerveza Luthier,Cerveza artesanal,Concepción,,respaldo: pyme con 2 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,todas,10
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,1.6933,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,totemcerveza,adamic_adar,dentro,1
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,adamic_adar,dentro,2
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,1.5859,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,totemcerveza,adamic_adar,dentro,2
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,1.072,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,adamic_adar,dentro,3
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.0278,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,totemcerveza,adamic_adar,dentro,4
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,totemcerveza,adamic_adar,dentro,5
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,1.0278,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,totemcerveza,adamic_adar,dentro,4
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,1.0278,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,totemcerveza,adamic_adar,dentro,5
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,,respaldo: pyme con 5 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,dentro,6
 cervezatoten,Cerveza Toten,Cerveza artesanal,Concepción,,respaldo: pyme con 4 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,dentro,7
 cerveza.campanil,Cerveza Campanil,Cerveza artesanal,Concepción,,respaldo: pyme con 3 vínculos del mismo rubro,3,True,totemcerveza,adamic_adar,dentro,8
@@ -10015,11 +10015,11 @@ humanmob,Human Mob,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,
 sagradaworld,SGDA,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,totemcerveza,adamic_adar,puente,8
 simpl.cl,Simpl,Ropa urbana,Santiago,,respaldo: pyme con 19 vínculos,0,True,totemcerveza,adamic_adar,puente,9
 eros.tienda_,Eros Tienda,Ropa urbana,Sin ubicación declarada,,respaldo: pyme con 18 vínculos,0,True,totemcerveza,adamic_adar,puente,10
-kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.051,"3 vínculos en común: El Regreso Beer, Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,pagerank_personalizado,todas,1
+kunstmannchile,Cervecería Kunstmann,Cerveza artesanal,Valdivia,0.051,"3 vínculos en común: Cerveza Bordelago, El Regreso Beer, Bar Bundor",3,False,totemcerveza,pagerank_personalizado,todas,1
 cafemoro.valdivia,Café Moro,Cafetería y pastelería,Valdivia,0.0328,"3 vínculos en común: El Regreso Beer, Bar Bundor, El Growler",3,False,totemcerveza,pagerank_personalizado,todas,2
-cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.0311,"2 vínculos en común: El Regreso Beer, Cerveza Bordelago",3,False,totemcerveza,pagerank_personalizado,todas,3
+cervezatrippy,Cerveza Trippy,Cerveza artesanal,Concepción,0.0311,"2 vínculos en común: Cerveza Bordelago, El Regreso Beer",3,False,totemcerveza,pagerank_personalizado,todas,3
 delmago_pv,Cervecería Del Mago,Cerveza artesanal,Puerto Varas,0.0274,"2 vínculos en común: Cerveza Bordelago, Bar Bundor",3,False,totemcerveza,pagerank_personalizado,todas,4
-cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.022,"2 vínculos en común: Cervecería Viralata, Cerveza Bordelago",3,False,totemcerveza,pagerank_personalizado,todas,5
+cerveceriakross,Cervecería Kross,Cerveza artesanal,Curacaví,0.022,"2 vínculos en común: Cerveza Bordelago, Cervecería Viralata",3,False,totemcerveza,pagerank_personalizado,todas,5
 cervezafuzz,Cerveza Fuzz,Cerveza artesanal,Penco,0.0158,cercana en la red (paseo aleatorio),3,False,totemcerveza,pagerank_personalizado,todas,6
 cervezabundor,Cerveza Bundor,Cerveza artesanal,Valdivia,0.0119,1 vínculo en común: Cervecería Viralata,6,False,totemcerveza,pagerank_personalizado,todas,7
 valdiloche,Valdiloche,Alimentos,Valdivia,0.0098,cercana en la red (paseo aleatorio),5,False,totemcerveza,pagerank_personalizado,todas,8
