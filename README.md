@@ -16,7 +16,9 @@ marca para llegar a una audiencia afín pero nueva, y qué pymes funcionan como 
 | Arista | Instagram muestra a una pyme entre las "cuentas similares" de la otra |
 | Peso | 1 si la sugerencia va en un solo sentido; 2 si va en ambos (doble vínculo) |
 
-Los datos los recolectó el grupo en noviembre de 2026. Solo se guardaron perfiles comerciales públicos y, de cada lista
+Los datos los recolectó el grupo en noviembre de 2026. La red (184 nodos y 514 aristas) queda bajo el mínimo de 300 nodos
+y 1.000 aristas de la pauta, porque se construyó desde cero después del Hito 1, cuando el profesor pidió cambiar la red de
+notas olfativas por la de pymes chilenas. Su fragmentación en 19 componentes es uno de los hallazgos. Solo se guardaron perfiles comerciales públicos y, de cada lista
 de cuentas similares, solo las cuentas que también son pymes de la muestra.
 
 ## Resultados principales
